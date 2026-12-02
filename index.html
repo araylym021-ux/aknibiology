@@ -366,6 +366,7 @@
           <button data-nav="home" onclick="switchTab('home')" class="nav-pill active px-2.5 py-2 rounded-xl text-xs font-bold bg-white text-sageDark shadow-sm transition-all">Басты</button>
           <button data-nav="lab" onclick="switchTab('lab')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">🔬 Био Лаб</button>
           <button data-nav="chemlab" onclick="switchTab('chemlab')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">⚗️ Химия Лаб</button>
+          <button data-nav="simstudio" onclick="switchTab('simstudio')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">✨ Симуляция</button>
           <button data-nav="anatomy" onclick="switchTab('anatomy')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">🫀 Анатомия</button>
           <button data-nav="history" onclick="switchTab('history')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">🇰🇿 Тарих</button>
           <button data-nav="mathlit" onclick="switchTab('mathlit')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">🧮 Мат. сауат.</button>
@@ -373,7 +374,10 @@
             <span>✨ ЖИ Студия</span>
           </button>
           <button data-nav="cards" onclick="switchTab('cards')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">Тест</button>
+          <button data-nav="notes" onclick="switchTab('notes')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">📖 Конспект</button>
           <button data-nav="scientists" onclick="switchTab('scientists')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">🧬 Ғалымдар</button>
+          <button data-nav="laws" onclick="switchTab('laws')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">⚖️ Заңдар</button>
+          <button data-nav="terms" onclick="switchTab('terms')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">📖 Терминдер</button>
           <button data-nav="formulas" onclick="switchTab('formulas')" class="nav-pill px-2.5 py-2 rounded-xl text-xs font-bold text-inkMuted hover:text-inkDark transition-all">Формула</button>
         </nav>
 
@@ -415,6 +419,8 @@
         <button data-nav="cards" onclick="switchTab('cards')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">🃏 Карточка &amp; Тест</button>
         <button data-nav="notes" onclick="switchTab('notes')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">📖 Конспект</button>
         <button data-nav="scientists" onclick="switchTab('scientists')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">🧬 Ғалымдар (48)</button>
+        <button data-nav="laws" onclick="switchTab('laws')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">⚖️ Заңдар (16)</button>
+        <button data-nav="terms" onclick="switchTab('terms')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">📖 Терминдер (120+)</button>
         <button data-nav="formulas" onclick="switchTab('formulas')" class="nav-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold text-inkMuted">📐 Формулалар</button>
       </div>
     </div>
@@ -570,220 +576,269 @@
             Кез келген тақырыпқа кітап стиліндегі конспект, майндмап, 25 флеш-карточка және 40 сұрақтық тест құрастыр.
           </p>
         </div>
+
+        <div onclick="switchTab('terms')" class="organic-card shimmer-hover rounded-[1.75rem] p-6 cursor-pointer group bg-gradient-to-br from-teal-50/90 to-creamCard">
+          <div class="flex items-start justify-between mb-4">
+            <div class="p-3.5 rounded-2xl bg-teal-100 text-teal-800 text-2xl group-hover:scale-110 transition-transform">📖</div>
+            <span class="px-2.5 py-1 rounded-full bg-white text-teal-800 text-[11px] font-bold shadow-sm">А–Я Толық сөздік (125+)</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-inkDark group-hover:text-teal-800 transition-colors">Биология Терминдер Сөздігі</h3>
+          <p class="text-xs sm:text-sm text-inkMuted mt-1.5 leading-relaxed">
+            ҰБТ оқулықтарындағы А-дан Я-ға дейінгі барлық биологиялық терминдер мен ұғымдардың нақты анықтамалары.
+          </p>
+        </div>
+
+        <div onclick="switchTab('laws')" class="organic-card shimmer-hover rounded-[1.75rem] p-6 cursor-pointer group bg-gradient-to-br from-purple-50/90 to-creamCard">
+          <div class="flex items-start justify-between mb-4">
+            <div class="p-3.5 rounded-2xl bg-purple-100 text-purple-800 text-2xl group-hover:scale-110 transition-transform">⚖️</div>
+            <span class="px-2.5 py-1 rounded-full bg-white text-purple-800 text-[11px] font-bold shadow-sm">ҰБТ-дағы 16 Заң</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-inkDark group-hover:text-purple-800 transition-colors">Биологиялық Заңдар &amp; Ережелер</h3>
+          <p class="text-xs sm:text-sm text-inkMuted mt-1.5 leading-relaxed">
+            Мендель, Морган, Вавилов, Харди-Вайнберг, Чаргафф, Линдеман, Аллен, Бергман және биогенетикалық заңдар.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- 2. ВИРТУАЛДЫ БИОЛОГИЯЛЫҚ ЗЕРТХАНА (24 SIMULATIONS)         -->
+    <!-- 2. БИОЛОГИЯЛЫҚ ЗЕРТХАНА (24 ТІРІ СИМУЛЯЦИЯ)               -->
     <!-- ========================================================= -->
     <section id="tab-lab" class="tab-section space-y-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-sageMain">24 Тірі қозғалысты тәжірибе</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">🔬 Виртуалды биологиялық зертхана</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-sageMain">Интерактивті 2D модельдер • ҰБТ практикасы</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">🔬 Биологиялық Зертхана (24 симуляция)</h2>
         </div>
 
-        <!-- Category Filters -->
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
-          <button onclick="filterLabCategory('all', this)" class="lab-cat-btn active shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (24)</button>
-          <button onclick="filterLabCategory('bioenergetics', this)" class="lab-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-blushPink/80 text-deepRose border border-roseAccent/20">⚡ Биоэнергетика &amp; Синтез</button>
-          <button onclick="filterLabCategory('cytology', this)" class="lab-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">Цитология</button>
-          <button onclick="filterLabCategory('membrane', this)" class="lab-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">Мембрана &amp; Транспорт</button>
-          <button onclick="filterLabCategory('biochem', this)" class="lab-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">Биохимия &amp; Ферменттер</button>
-          <button onclick="filterLabCategory('methods', this)" class="lab-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">Әдістер &amp; Вирустар</button>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button onclick="filterLabCategory('all', this)" class="lab-cat-btn active px-3 py-1.5 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (24)</button>
+          <button onclick="filterLabCategory('bioenergetics', this)" class="lab-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">⚡ Биоэнергетика</button>
+          <button onclick="filterLabCategory('cytology', this)" class="lab-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧬 Цитология</button>
+          <button onclick="filterLabCategory('membrane', this)" class="lab-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫧 Мембрана</button>
+          <button onclick="filterLabCategory('biochem', this)" class="lab-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧪 Биохимия</button>
+          <button onclick="filterLabCategory('methods', this)" class="lab-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🔬 Әдістер</button>
         </div>
       </div>
 
-      <!-- Active Simulation Interactive Stage -->
-      <div id="labActiveStage" class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-sageSoft/80">
+      <!-- Active Simulation Stage -->
+      <div id="labActiveStage" class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-sageSoft">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7 bg-gradient-to-b from-sageBg to-pastelPink/60 rounded-3xl p-4 sm:p-6 border border-white flex flex-col items-center justify-between min-h-[360px]">
-            <div class="w-full flex items-center justify-between mb-2">
-              <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-sageDark bg-white/85 px-3 py-1 rounded-full">
+          <div class="lg:col-span-6 bg-gradient-to-br from-sageBg/80 via-white to-pastelPink/50 rounded-3xl p-4 sm:p-5 border border-sageSoft space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 text-xs font-extrabold text-sageDark">
                 <span id="labMotionDot" class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
                 <span id="labMotionStatusText">Тірі анимация белсенді</span>
-              </span>
-              <button onclick="toggleLabMotion()" id="labMotionToggleBtn" class="px-3 py-1 rounded-xl bg-white hover:bg-sageSoft text-inkDark text-xs font-bold border border-sageSoft shadow-2xs transition-colors flex items-center gap-1.5">
+              </div>
+              <button onclick="toggleLabMotion()" class="px-3 py-1 rounded-xl bg-white border border-sageSoft text-xs font-bold text-inkDark hover:bg-sageBg transition-colors flex items-center gap-1.5">
                 <i id="labMotionIcon" class="fa-solid fa-pause text-roseAccent"></i>
                 <span id="labMotionBtnLabel">Анимация: Қосулы</span>
               </button>
             </div>
-            <div id="labSvgContainer" class="w-full flex items-center justify-center transition-all duration-300"></div>
-            <div id="labControls" class="mt-4 w-full flex flex-wrap items-center justify-center gap-2.5"></div>
+            <div id="labSvgContainer" class="bg-white/90 rounded-2xl p-2 border border-sageSoft/70"></div>
+            <div id="labControls" class="flex flex-wrap items-center justify-center gap-2 pt-1"></div>
           </div>
 
-          <div class="lg:col-span-5 space-y-4">
+          <div class="lg:col-span-6 space-y-4">
             <div class="flex items-center justify-between">
-              <span id="labBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blushPink text-deepRose text-xs font-bold">
-                <i class="fa-solid fa-flask"></i> Симуляция
-              </span>
+              <span id="labBadge" class="px-3 py-1 rounded-full bg-sageSoft text-sageDark text-xs font-extrabold">Симуляция</span>
               <span id="labNumberTag" class="text-xs font-extrabold text-inkMuted">#1 / 24</span>
             </div>
             <h3 id="labTitle" class="text-xl sm:text-2xl font-extrabold text-inkDark leading-snug">Кребс циклі</h3>
-            <p id="labDesc" class="text-sm text-inkMuted leading-relaxed"></p>
-            <div class="bg-warmSand rounded-2xl p-4 border border-sageSoft space-y-1.5">
-              <div class="text-xs font-extrabold text-sageDark uppercase tracking-wider">📌 ҰБТ-ға арналған кілт дерек:</div>
-              <p id="labUntNote" class="text-xs sm:text-sm text-inkDark font-medium leading-relaxed"></p>
-            </div>
-            <div id="labInteractiveFeedback" class="text-xs font-bold text-sageDark bg-sageSoft/70 px-4 py-2.5 rounded-xl">
-              Тәжірибені басқару үшін сол жақтағы батырмалар мен жүгірткілерді қолданыңыз.
+            <p id="labDesc" class="text-xs sm:text-sm text-inkMuted leading-relaxed"></p>
+            <div class="p-4 rounded-2xl bg-warmSand border border-blushPink space-y-1.5">
+              <div class="text-xs font-extrabold uppercase text-deepRose">🎯 ҰБТ-да келетін негізгі дерек:</div>
+              <p id="labUntNote" class="text-xs sm:text-sm font-semibold text-inkDark leading-relaxed"></p>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Grid of All 24 Lab Cards -->
-      <div id="labCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <!-- All Simulations Grid -->
+      <div id="labCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- 2.2 ХИМИЯ ЗЕРТХАНАСЫ (INTERACTIVE LIVE CHEMICAL LAB)      -->
+    <!-- 2.2 ХИМИЯЛЫҚ ЗЕРТХАНА (14 ТІРІ РЕАКЦИЯ СИМУЛЯТОРЫ)        -->
     <!-- ========================================================= -->
     <section id="tab-chemlab" class="tab-section space-y-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-roseAccent">Тірі химиялық реакциялар • От • Жарылыс • Еру</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">⚗️ Интерактивті Химиялық Зертхана (14 Реакция)</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-roseAccent">Жалын • Жарылыс • Тұнба • Индикаторлар</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">⚗️ Тірі Химиялық Зертхана (14 тәжірибе)</h2>
         </div>
 
-        <!-- Chemistry Category Filters -->
-        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
-          <button onclick="filterChemCategory('all', this)" class="chem-cat-btn active shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (14)</button>
-          <button onclick="filterChemCategory('pyro', this)" class="chem-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-blushPink/80 text-deepRose border border-roseAccent/20">🔥 От, Жарылыс &amp; Жанартау</button>
-          <button onclick="filterChemCategory('qualitative', this)" class="chem-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧪 Сапалық реакциялар</button>
-          <button onclick="filterChemCategory('dissolution', this)" class="chem-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫧 Еру, Шыжылдау &amp; Газдар</button>
-          <button onclick="filterChemCategory('organic', this)" class="chem-cat-btn shrink-0 px-3.5 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧬 Органикалық химия</button>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button onclick="filterChemCategory('all', this)" class="chem-cat-btn active px-3 py-1.5 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (14)</button>
+          <button onclick="filterChemCategory('pyro', this)" class="chem-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🔥 Жану &amp; Жарылыс</button>
+          <button onclick="filterChemCategory('dissolution', this)" class="chem-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫧 Еру &amp; Газ бөліну</button>
+          <button onclick="filterChemCategory('qualitative', this)" class="chem-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧪 Сапалық реакция</button>
+          <button onclick="filterChemCategory('organic', this)" class="chem-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🪞 Органика</button>
         </div>
       </div>
 
       <!-- Active Chemistry Reaction Stage -->
-      <div id="chemActiveStage" class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-roseAccent/35 bg-gradient-to-br from-creamCard via-white to-pastelPink/40">
+      <div id="chemActiveStage" class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-blushPink">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <!-- Left: Live Animated Chemical Reactor Viewport -->
-          <div class="lg:col-span-7 bg-gradient-to-b from-slate-900 via-slate-800 to-slate-900 rounded-3xl p-4 sm:p-6 border-2 border-slate-700/80 shadow-xl flex flex-col items-center justify-between min-h-[390px] relative overflow-hidden">
-            <div class="w-full flex items-center justify-between mb-2 z-10">
-              <span id="chemStatusPill" class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-amber-300 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/15">
-                <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                <span id="chemStageStatusText">Реакция жүріп жатыр</span>
-              </span>
-              <span id="chemTempBadge" class="text-[11px] font-mono font-bold text-rose-300 bg-rose-500/20 px-2.5 py-1 rounded-xl border border-rose-400/30">
-                ΔH &lt; 0 • Экзотермиялық
-              </span>
+          <div class="lg:col-span-6 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950 rounded-3xl p-4 sm:p-5 border border-slate-700 shadow-inner space-y-3 text-white">
+            <div class="flex items-center justify-between gap-2">
+              <span id="chemTempBadge" class="px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/40 text-rose-200 text-xs font-extrabold">💥 Экзотермиялық</span>
+              <span id="chemStageStatusText" class="text-xs font-bold text-slate-300">Реакция белсенді жүріп жатыр</span>
             </div>
-
-            <div id="chemSvgViewport" class="w-full flex items-center justify-center my-auto z-10">
-              <!-- Live animated chemistry SVG rendered here -->
-            </div>
-
-            <!-- Interactive Reaction Controls -->
-            <div id="chemControlsBar" class="mt-4 w-full flex flex-wrap items-center justify-center gap-2 z-10">
-              <!-- Dynamic buttons rendered here -->
-            </div>
+            <div id="chemSvgViewport" class="bg-slate-950/60 rounded-2xl p-2 border border-slate-800"></div>
+            <div id="chemControlsBar" class="flex flex-wrap items-center justify-center gap-2 pt-1"></div>
           </div>
 
-          <!-- Right: Equation, Ionic Equation, Visual Signs & UNT Notes -->
-          <div class="lg:col-span-5 space-y-4">
+          <div class="lg:col-span-6 space-y-4">
             <div class="flex items-center justify-between">
-              <span id="chemBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blushPink text-deepRose text-xs font-bold">
-                <i class="fa-solid fa-fire-flame-curved"></i> Химиялық реакция
-              </span>
+              <span id="chemBadge" class="px-3 py-1 rounded-full bg-blushPink text-deepRose text-xs font-extrabold">🔥 Реакция</span>
               <span id="chemNumTag" class="text-xs font-extrabold text-inkMuted">#1 / 14</span>
             </div>
-
             <h3 id="chemTitle" class="text-xl sm:text-2xl font-extrabold text-inkDark leading-snug">Сілтілік металдардың сумен әрекеттесуі</h3>
 
-            <!-- Chemical Equation Box -->
-            <div class="p-3.5 rounded-2xl bg-gradient-to-r from-sageBg to-pastelPink/70 border border-sageSoft space-y-1.5">
-              <div class="text-[11px] font-extrabold uppercase text-sageDark">⚗️ Молекулалық теңдеу:</div>
-              <div id="chemEquation" class="font-mono text-xs sm:text-sm font-extrabold text-inkDark overflow-x-auto">2Na + 2H₂O → 2NaOH + H₂↑ + Q</div>
-              <div class="text-[11px] font-extrabold uppercase text-deepRose pt-1">⚡ Қысқартылған иондық теңдеу:</div>
-              <div id="chemIonicEquation" class="font-mono text-xs font-bold text-deepRose overflow-x-auto">2Na⁰ + 2H₂O → 2Na⁺ + 2OH⁻ + H₂↑</div>
+            <div class="p-3.5 rounded-2xl bg-slate-900 text-amber-300 font-mono text-xs sm:text-sm font-extrabold overflow-x-auto">
+              <div id="chemEquation">2K + 2H₂O → 2KOH + H₂↑ + Q</div>
+              <div id="chemIonicEquation" class="text-[11px] text-sky-300 font-semibold mt-1"></div>
             </div>
 
-            <!-- Visual Observation -->
             <div class="space-y-1">
-              <div class="text-xs font-extrabold uppercase text-amber-700">👁️ Реакция белгілері (Байқалатын құбылыс):</div>
-              <p id="chemObservation" class="text-xs sm:text-sm text-inkDark leading-relaxed"></p>
+              <div class="text-xs font-extrabold uppercase text-sageDark">👁️ Тәжірибе барысы мен бақылау:</div>
+              <p id="chemObservation" class="text-xs sm:text-sm text-inkMuted leading-relaxed"></p>
             </div>
 
-            <!-- UNT Note -->
-            <div class="bg-warmSand rounded-2xl p-4 border border-sageSoft space-y-1">
-              <div class="text-xs font-extrabold text-sageDark uppercase tracking-wider">🎯 ҰБТ-дағы маңызды дерек:</div>
-              <p id="chemUntNote" class="text-xs sm:text-sm text-inkDark font-medium leading-relaxed"></p>
+            <div class="p-4 rounded-2xl bg-warmSand border border-sageSoft space-y-1">
+              <div class="text-xs font-extrabold uppercase text-deepRose">🎯 ҰБТ кілт ережесі:</div>
+              <p id="chemUntNote" class="text-xs sm:text-sm font-semibold text-inkDark leading-relaxed"></p>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Grid of All 14 Chemistry Reactions -->
-      <div id="chemCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <!-- All Chemistry Reactions Grid -->
+      <div id="chemCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
     </section>
 
     <!-- ========================================================= -->
-    <!-- 2.5 АНАТОМИЯ 2D (UNCHANGED 14 INTERACTIVE MODELS)         -->
+    <!-- 2.3 ИНТЕРАКТИВТІ СИМУЛЯЦИЯ (МЕКТЕП ЗЕРТХАНАСЫ СТИЛІНДЕ)  -->
+    <!-- ========================================================= -->
+    <section id="tab-simstudio" class="tab-section space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-sageMain">Қадамдық модельдеу • «Люпе» молекулалық көрінісі • Тренинг</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">✨ Интерактивті Симуляциялар (Биология &amp; Химия)</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button onclick="filterSimStudio('all', this)" class="sim-studio-cat active px-3 py-1.5 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (8)</button>
+          <button onclick="filterSimStudio('bio', this)" class="sim-studio-cat px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🌿 Биология</button>
+          <button onclick="filterSimStudio('chem', this)" class="sim-studio-cat px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">⚗️ Химия</button>
+        </div>
+      </div>
+
+      <!-- Main Interactive Stage -->
+      <div id="simStudioStage" class="rounded-[2rem] border border-sageSoft shadow-xl overflow-hidden transition-colors duration-500 bg-white">
+        <!-- Top Control Bar -->
+        <div class="px-5 sm:px-7 py-4 border-b border-slate-200/30 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="flex items-start gap-3">
+            <div id="simStudioIcon" class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl shrink-0">🌿</div>
+            <div>
+              <h3 id="simStudioTitle" class="text-xl sm:text-2xl font-extrabold tracking-tight">Фотосинтез</h3>
+              <p id="simStudioSubtitle" class="text-xs sm:text-sm opacity-80 mt-0.5">Жарық пен судың квантынан глюкозаға дейінгі жолды қадағалаңыз.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button onclick="toggleSimStudioPlay()" id="simPlayPauseBtn" class="w-9 h-9 rounded-xl border border-slate-300/40 flex items-center justify-center text-xs font-bold hover:opacity-80 transition" title="Кідірту / Жалғастыру">
+              <i id="simPlayPauseIcon" class="fa-solid fa-pause"></i>
+            </button>
+            <div class="flex items-center rounded-xl border border-slate-300/40 overflow-hidden text-xs font-extrabold">
+              <button onclick="setSimStudioSpeed(1)" id="simSpeed1Btn" class="px-3 py-2 bg-emerald-600 text-white">×1</button>
+              <button onclick="setSimStudioSpeed(2)" id="simSpeed2Btn" class="px-3 py-2 opacity-75 hover:opacity-100">×2</button>
+            </div>
+            <button onclick="resetSimStudio()" class="px-3 py-2 rounded-xl border border-slate-300/40 text-xs font-bold hover:opacity-80 transition">
+              Қайта бастау
+            </button>
+            <button onclick="toggleSimStudioHints()" class="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-300/40 text-xs font-bold">
+              <span>Түсіндірмелер</span>
+              <span id="simHintSwitch" class="w-8 h-4 rounded-full bg-emerald-500 relative inline-flex items-center transition-colors">
+                <span id="simHintKnob" class="w-3 h-3 rounded-full bg-white translate-x-4 transition-transform"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step Navigation & View/Training Mode -->
+        <div class="px-5 sm:px-7 py-3 border-b border-slate-200/30 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div id="simStudioStepsBar" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5"></div>
+          <div class="flex items-center rounded-xl border border-slate-300/40 p-0.5 text-xs font-extrabold shrink-0 self-start md:self-auto">
+            <button onclick="setSimStudioMode('view')" id="simModeViewBtn" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 text-white transition">Көру</button>
+            <button onclick="setSimStudioMode('train')" id="simModeTrainBtn" class="px-3.5 py-1.5 rounded-lg opacity-75 hover:opacity-100 transition">Тренинг</button>
+          </div>
+        </div>
+
+        <!-- Interactive Animated Viewport -->
+        <div id="simStudioViewport" class="relative w-full min-h-[340px] sm:min-h-[410px] flex items-center justify-center overflow-hidden"></div>
+
+        <!-- Training Question Panel -->
+        <div id="simStudioTrainPanel" class="hidden p-5 sm:p-6 border-t border-slate-200/30"></div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="simStudioCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 2.5 АНАТОМИЯ 2D АТЛАСЫ (ИНТЕРАКТИВТІ МҮШЕЛЕР)             -->
     <!-- ========================================================= -->
     <section id="tab-anatomy" class="tab-section space-y-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-roseAccent">Интерактивті 2D Атлас</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">🫀 Анатомия 2D: Мүшелер құрылысы мен физиологиясы</h2>
+          <span class="text-xs font-bold uppercase tracking-wider text-roseAccent">Интерактивті 2D Атлас • Нүктелерді басып зерттеңіз</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">🫀 Адам Анатомиясы &amp; Физиологиясы</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="anat-btn-brain" onclick="selectAnatomyOrgan('brain')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-sageMain text-white shadow">🧠 Ми</button>
+          <button id="anat-btn-heart" onclick="selectAnatomyOrgan('heart')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫀 Жүрек</button>
+          <button id="anat-btn-eye" onclick="selectAnatomyOrgan('eye')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">👁️ Көз</button>
+          <button id="anat-btn-ear" onclick="selectAnatomyOrgan('ear')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">👂 Құлақ</button>
+          <button id="anat-btn-lungs" onclick="selectAnatomyOrgan('lungs')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫁 Өкпе</button>
+          <button id="anat-btn-kidney" onclick="selectAnatomyOrgan('kidney')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🫘 Бүйрек</button>
+          <button id="anat-btn-digestive" onclick="selectAnatomyOrgan('digestive')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🍽️ Асқорыту</button>
+          <button id="anat-btn-liver" onclick="selectAnatomyOrgan('liver')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🟤 Бауыр</button>
+          <button id="anat-btn-spleen" onclick="selectAnatomyOrgan('spleen')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🩸 Көкбауыр</button>
+          <button id="anat-btn-neuron" onclick="selectAnatomyOrgan('neuron')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">⚡ Нейрон</button>
+          <button id="anat-btn-bone" onclick="selectAnatomyOrgan('bone')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🦴 Сүйек</button>
+          <button id="anat-btn-tooth" onclick="selectAnatomyOrgan('tooth')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🦷 Тіс</button>
+          <button id="anat-btn-skin" onclick="selectAnatomyOrgan('skin')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🖐️ Тері</button>
+          <button id="anat-btn-fertilization" onclick="selectAnatomyOrgan('fertilization')" class="anat-tab-btn px-3 py-2 rounded-xl text-xs font-bold bg-white text-inkDark border border-sageSoft">🧬 Ұрықтану</button>
         </div>
       </div>
 
-      <!-- Organ Selector Tabs -->
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-        <button onclick="selectAnatomyOrgan('brain')" id="anat-btn-brain" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-sageMain text-white shadow">🧠 Ми құрылысы</button>
-        <button onclick="selectAnatomyOrgan('ear')" id="anat-btn-ear" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">👂 Құлақ &amp; Ішкі лабиринт</button>
-        <button onclick="selectAnatomyOrgan('kidney')" id="anat-btn-kidney" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🫘 Бүйрек &amp; Зәр жүйесі</button>
-        <button onclick="selectAnatomyOrgan('lungs')" id="anat-btn-lungs" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🫁 Өкпе &amp; Альвеола</button>
-        <button onclick="selectAnatomyOrgan('bone')" id="anat-btn-bone" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🦴 Сүйек &amp; Буын</button>
-        <button onclick="selectAnatomyOrgan('tooth')" id="anat-btn-tooth" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🦷 Тіс құрылысы</button>
-        <button onclick="selectAnatomyOrgan('eye')" id="anat-btn-eye" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">👁️ Көз құрылысы</button>
-        <button onclick="selectAnatomyOrgan('heart')" id="anat-btn-heart" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🫀 Жүрек &amp; Қанайналым</button>
-        <button onclick="selectAnatomyOrgan('liver')" id="anat-btn-liver" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🟤 Бауыр &amp; Өт қабы</button>
-        <button onclick="selectAnatomyOrgan('spleen')" id="anat-btn-spleen" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🩸 Көкбауыр (Иммунитет)</button>
-        <button onclick="selectAnatomyOrgan('neuron')" id="anat-btn-neuron" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">⚡ Нейрон &amp; Омыртқа</button>
-        <button onclick="selectAnatomyOrgan('fertilization')" id="anat-btn-fertilization" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🧬 Ұрықтану (Зигота)</button>
-        <button onclick="selectAnatomyOrgan('skin')" id="anat-btn-skin" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🖐️ Тері құрылысы</button>
-        <button onclick="selectAnatomyOrgan('digestive')" id="anat-btn-digestive" class="anat-tab-btn shrink-0 px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold bg-white text-inkDark border border-sageSoft">🍽️ Асқорыту жүйесі</button>
-      </div>
-
-      <!-- Interactive 2D Anatomy Workspace -->
-      <div class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-blushPink/70">
+      <div class="organic-card rounded-[2rem] p-6 sm:p-8 border-2 border-sageSoft">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div class="lg:col-span-7 bg-gradient-to-br from-creamCard via-sageBg/70 to-pastelPink/60 rounded-3xl p-4 sm:p-6 border border-white space-y-4">
+          <div class="lg:col-span-6 bg-gradient-to-br from-pastelPink/60 via-white to-sageBg/70 rounded-3xl p-4 sm:p-6 border border-blushPink space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h3 id="anatOrganTitle" class="text-lg sm:text-xl font-extrabold text-inkDark">Мидың құрылысы</h3>
-                <p class="text-xs text-inkMuted">Құрылым атауын көру үшін сызбадағы нүктелерді немесе төмендегі бөліктерді басыңыз</p>
-              </div>
-              <div id="anatPhysioControls" class="flex flex-wrap items-center gap-1.5"></div>
+              <span class="text-xs font-extrabold text-deepRose">📍 Сызбадағы нөмірлерді басыңыз</span>
+              <div id="anatPhysioControls" class="flex flex-wrap gap-1.5"></div>
             </div>
-
-            <div id="anatSvgViewport" class="w-full flex items-center justify-center bg-white/80 rounded-2xl p-3 border border-sageSoft/70"></div>
-            <div id="anatPartsPills" class="flex flex-wrap gap-1.5 pt-1"></div>
+            <div id="anatSvgViewport" class="bg-white/95 rounded-2xl p-2 border border-sageSoft"></div>
+            <div id="anatPartsPills" class="flex flex-wrap gap-1.5"></div>
           </div>
 
-          <div class="lg:col-span-5 space-y-4">
-            <div class="bg-white/95 rounded-3xl p-6 border border-sageSoft shadow-sm space-y-4">
-              <div class="flex items-center justify-between">
-                <span class="px-3 py-1 rounded-full bg-blushPink text-deepRose text-xs font-extrabold">Таңдалған құрылым</span>
-                <span id="anatPartLatin" class="text-xs font-bold italic text-inkMuted">Lobus frontalis</span>
+          <div class="lg:col-span-6 space-y-4">
+            <h3 id="anatOrganTitle" class="text-xl sm:text-2xl font-extrabold text-inkDark">Ми құрылысы</h3>
+            <p id="anatOrganOverview" class="text-xs sm:text-sm text-inkMuted leading-relaxed"></p>
+
+            <div class="p-5 rounded-3xl bg-white/95 border-2 border-blushPink space-y-3 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h4 id="anatPartName" class="text-lg font-extrabold text-deepRose">1. Маңдай бөлігі</h4>
+                <span id="anatPartLatin" class="px-3 py-1 rounded-full bg-sageSoft text-sageDark text-xs font-bold">Латынша атауы</span>
               </div>
-              <h4 id="anatPartName" class="text-xl sm:text-2xl font-extrabold text-inkDark">Маңдай бөлігі</h4>
-              <div class="space-y-1.5">
-                <div class="text-xs font-extrabold uppercase text-sageDark">⚙️ Құрылысы мен қызметі:</div>
-                <p id="anatPartFunc" class="text-sm text-inkDark leading-relaxed"></p>
-              </div>
-              <div class="p-4 rounded-2xl bg-warmSand border border-sageSoft space-y-1">
-                <div class="text-xs font-extrabold uppercase text-deepRose">🎯 ҰБТ-да жиі келетін дерек:</div>
+              <p id="anatPartFunc" class="text-xs sm:text-sm text-inkDark leading-relaxed"></p>
+              <div class="p-3.5 rounded-2xl bg-warmSand border border-sageSoft">
+                <div class="text-[11px] font-extrabold uppercase text-sageDark mb-1">🎯 ҰБТ-да жиі сұралады:</div>
                 <p id="anatPartUnt" class="text-xs sm:text-sm font-semibold text-inkDark leading-relaxed"></p>
               </div>
-            </div>
-
-            <div class="p-5 rounded-3xl bg-sageBg/85 border border-sageSoft space-y-1.5">
-              <div class="text-xs font-extrabold text-sageDark uppercase">📋 Анализатор / Жүйе туралы жалпы анықтама:</div>
-              <p id="anatOrganOverview" class="text-xs sm:text-sm text-inkMuted leading-relaxed"></p>
             </div>
           </div>
         </div>
@@ -1315,6 +1370,84 @@
       </div>
 
       <div id="scientistsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6.2 БИОЛОГИЯЛЫҚ ЗАҢДАР МЕН ЕРЕЖЕЛЕР (16 НЕГІЗГІ ЗАҢ)        -->
+    <!-- ========================================================= -->
+    <section id="tab-laws" class="tab-section space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-purple-700">ҰБТ міндетті теориясы • Авторлары, мәні және мысалдары</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">⚖️ Биологиядағы 16 негізгі заң мен ереже</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="lawsCountBadge" class="px-4 py-2 rounded-2xl bg-purple-100 text-purple-900 text-xs font-extrabold">Барлығы: 16 заң</span>
+          <button onclick="loadLawsToFlashcards()" class="btn-organic px-4 py-2 rounded-2xl bg-roseAccent text-white text-xs font-bold shadow">
+            🃏 3D Карточка ретінде жаттау
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Category Filter for Laws -->
+      <div class="organic-card rounded-3xl p-4 sm:p-5 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <div class="md:col-span-5 relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-inkMuted text-sm"></i>
+            <input type="text" id="lawsSearchInput" oninput="renderBiologyLaws()" placeholder="Заң атауы, ғалым аты немесе формула іздеу (мыс: Мендель, Аллен, 10%)..." class="w-full pl-10 pr-4 py-3 rounded-2xl bg-sageBg/70 border border-sageSoft text-sm font-medium text-inkDark outline-none focus:border-sageMain focus:bg-white transition-all" />
+          </div>
+          <div class="md:col-span-7 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+            <button onclick="filterLawCategory('all', this)" class="law-cat-btn active shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы (16)</button>
+            <button onclick="filterLawCategory('Генетика', this)" class="law-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-blushPink/80 text-deepRose">🧬 Генетика (7)</button>
+            <button onclick="filterLawCategory('Экология', this)" class="law-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-sageBg text-inkDark">🌿 Экология (5)</button>
+            <button onclick="filterLawCategory('Эволюция & Цитология', this)" class="law-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-sageBg text-inkDark">🦕 Эволюция &amp; Цитология (4)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Laws Cards Grid -->
+      <div id="biologyLawsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- 6.5 БИОЛОГИЯЛЫҚ ТЕРМИНДЕР СӨЗДІГІ (А–Я ТОЛЫҚ ГЛОССАРИЙ)     -->
+    <!-- ========================================================= -->
+    <section id="tab-terms" class="tab-section space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-700">ҰБТ оқулықтарының толық глоссарийі • А–Я</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-inkDark mt-1">📖 Биология терминдерінің түсіндірме сөздігі</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="termsTotalBadge" class="px-4 py-2 rounded-2xl bg-sageSoft text-sageDark text-xs font-extrabold">Барлығы: 126 термин</span>
+          <button onclick="loadTermsToFlashcards()" class="btn-organic px-4 py-2 rounded-2xl bg-roseAccent text-white text-xs font-bold shadow">
+            🃏 3D Карточка ретінде жаттау
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Alphabet + Category Filter Bar -->
+      <div class="organic-card rounded-3xl p-4 sm:p-5 space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+          <div class="md:col-span-5 relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-inkMuted text-sm"></i>
+            <input type="text" id="termsSearchInput" oninput="renderBiologyTerms()" placeholder="Термин немесе анықтама іздеу (мыс: Акросома, Митоз, Осмос)..." class="w-full pl-10 pr-4 py-3 rounded-2xl bg-sageBg/70 border border-sageSoft text-sm font-medium text-inkDark outline-none focus:border-sageMain focus:bg-white transition-all" />
+          </div>
+          <div class="md:col-span-7 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+            <button onclick="filterTermCategory('all', this)" class="term-cat-btn active shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-inkDark text-white">Барлығы</button>
+            <button onclick="filterTermCategory('Цитология & Генетика', this)" class="term-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-blushPink/80 text-deepRose">🧬 Цитология &amp; Генетика</button>
+            <button onclick="filterTermCategory('Анатомия & Физиология', this)" class="term-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-sageBg text-inkDark">🫀 Анатомия &amp; Физиология</button>
+            <button onclick="filterTermCategory('Ботаника & Зоология', this)" class="term-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-sageBg text-inkDark">🌿 Ботаника &amp; Зоология</button>
+            <button onclick="filterTermCategory('Эволюция & Экология', this)" class="term-cat-btn shrink-0 px-3 py-2 rounded-xl text-xs font-bold bg-sageBg text-inkDark">🌍 Эволюция &amp; Экология</button>
+          </div>
+        </div>
+
+        <!-- Alphabet Quick Filter -->
+        <div id="termsAlphabetBar" class="flex flex-wrap items-center gap-1 pt-2 border-t border-sageSoft/70"></div>
+      </div>
+
+      <!-- Terms Cards Grid -->
+      <div id="biologyTermsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
     <!-- ========================================================= -->
@@ -4463,7 +4596,11 @@
     // ===========================================================
     // 3. UNIVERSAL AI STUDY STUDIO (WITH LENGTH MODES)
     // ===========================================================
-    const apiKey = "";
+    // Сюда вставь адрес своего Cloudflare Worker (см. worker.js), например:
+    // "https://aqni-ai.ТВОЁ-ИМЯ.workers.dev"
+    // API-ключ на сайте НЕ хранится — он лежит в Cloudflare.
+    const AI_PROXY_URL = "";
+    const apiKey = AI_PROXY_URL;
     let currentGeneratedPack = null;
     let selectedNoteLengthMode = 'medium';
 
@@ -4543,7 +4680,7 @@
         if (apiKey !== undefined) {
           const systemInstruction = `Сен ҰБТ-ға (Биология, Химия, Қазақстан тарихы, Математикалық сауаттылық) дайындайтын жоғары деңгейлі оқулық авторысың. Жауапты ТЕК ТАЗА JSON форматында қайтар. Конспект бөлімдерінің саны: ${cfg.sectionCount}, әр бөлімнің көлемі: ${cfg.wordsPerSec}.`;
           const userPrompt = `Тақырып: "${topic}". Осы тақырып бойынша қазақ тілінде JSON құрастыр: { "topic": "${topic}", "noteSections": [{"heading": "...", "text": "..."}], "mindmap": {"root": "${topic}", "branches": [{"title": "...", "subs": ["...", "..."]}]}, "flashcards": [{"cat": "${topic}", "front": "...", "back": "..."}], "quiz": [{"q": "...", "opts": ["A", "B", "C", "D"], "ans": 0, "exp": "..."}] }`;
-          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`, {
+          const res = await fetch(`${AI_PROXY_URL}`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
@@ -4870,7 +5007,7 @@
           userParts.push({ inlineData: { mimeType: currentImgMime, data: currentImgB64 } });
         }
 
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`, {
+        const res = await fetch(`${AI_PROXY_URL}`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
@@ -5176,6 +5313,463 @@
     renderScientistsAndDates();
 
     // ===========================================================
+    // 12.2 COMPLETE 16 BIOLOGY LAWS & RULES (FROM USER'S 16 CARDS)
+    // ===========================================================
+    let currentLawCat = 'all';
+
+    const biologyLaws16 = [
+      {
+        num: 1,
+        title: 'Мендельдің I заңы — Біркелкілік заңы',
+        author: 'Грегор Мендель (1865 ж.)',
+        cat: 'Генетика',
+        formula: 'AA × aa → 100% Aa (барлығы біркелкі)',
+        essence: 'Бір-бірінен бір жұп баламалы белгісі бойынша ажыратылатын таза линиялы (гомозиготалы) дараларды будандастырғанда, бірінші ұрпақта (F₁) барлық даралар фенотипі мен генотипі жағынан біркелкі болады (тек доминантты белгі көрінеді).',
+        example: 'Сары (AA) және жасыл (aa) бұршақты будандастырғанда F₁ ұрпағында 100% сары түсті (Aa) бұршақ алынады.'
+      },
+      {
+        num: 2,
+        title: 'Мендельдің II заңы — Ажырау заңы',
+        author: 'Грегор Мендель (1865 ж.)',
+        cat: 'Генетика',
+        formula: 'Aa × Aa → Фенотип 3 : 1 | Генотип 1 : 2 : 1 (AA : 2Aa : aa)',
+        essence: 'Бірінші ұрпақтың екі гетерозиготалы (Aa) дараларын өзара будандастырғанда, екінші ұрпақта (F₂) белгілердің ажырауы жүреді: 75% доминантты және 25% рецессивті белгі көрініс береді.',
+        example: 'Толымсыз доминанттылық кезінде (мыс: қызыл және ақ түнсұлу гүлі) F₂ ұрпағында фенотип те, генотип те 1 : 2 : 1 қатынасында ажырайды.'
+      },
+      {
+        num: 3,
+        title: 'Мендельдің III заңы — Тәуелсіз тұқым қуалау заңы',
+        author: 'Грегор Мендель (1865 ж.)',
+        cat: 'Генетика',
+        formula: 'AaBb × AaBb → 9 : 3 : 3 : 1 (әртүрлі хромосомаларда)',
+        essence: 'Екі немесе одан да көп жұп баламалы белгілері бойынша ажыратылатын дараларды будандастырғанда, әрбір жұп гендер мен белгілер ұрпаққа бір-бірінен тәуелсіз таралып, жаңа комбинациялар түзеді.',
+        example: 'Бұл заң тек гендер гомологты емес әртүрлі хромосомаларда орналасқан жағдайда ғана орындалады.'
+      },
+      {
+        num: 4,
+        title: 'Гаметалар тазалығы ережесі',
+        author: 'Г. Мендель (1865 ж.) / У. Бэтсон (1902 ж.)',
+        cat: 'Генетика',
+        formula: 'Aa дара → 50% (A) және 50% (a) таза гаметалар',
+        essence: 'Жыныс жасушалары (гаметалар) түзілген кезде (мейоз барысында) әрбір гаметаға аллельді жұп гендердің тек біреуі ғана өтеді, сондықтан гамета генетикалық тұрғыдан «таза» болады.',
+        example: 'Гетерозиготалы (Aa) ағза екі түрлі гамета (A және a) түзеді; олардың ішінде ешқашан бір мезгілде екі аллель қатар кездеспейді.'
+      },
+      {
+        num: 5,
+        title: 'Морган заңы — Тіркесіп тұқым қуалау заңы',
+        author: 'Томас Хант Морган (1911 ж.)',
+        cat: 'Генетика',
+        formula: 'Бір хромосомадағы гендер = Бір тіркесу тобы',
+        essence: 'Бір хромосоманың бойында орналасқан гендер көбінесе бірге (тіркесіп) тұқым қуалайды және бір тіркесу тобын құрайды. Тіркесу тобының саны хромосомалардың гаплоидты (n) жиынтығына тең.',
+        example: 'Адамда 2n = 46 болғандықтан, тіркесу тобының саны n = 23 (әйелдерде 23, ерлерде X және Y хромосомалары есебінен 24).'
+      },
+      {
+        num: 6,
+        title: 'Вавиловтың гомологтық қатарлар заңы',
+        author: 'Николай Иванович Вавилов (1920 ж.)',
+        cat: 'Генетика',
+        formula: 'Генетикалық жақын түрлер = Ұқсас мутациялық қатарлар',
+        essence: 'Шығу тегі жағынан жақын туыстас түрлер мен туыстар тұқым қуалайтын өзгергіштіктің ұқсас қатарларымен сипатталады: бір түрде кездесетін мутацияны оған жақын басқа түрден де табуға болады.',
+        example: 'Бидай, қарабидай және арпа өсімдіктерінде масақтың қылтанақты немесе қылтанақсыз, ақ немесе қара дәнді формалары қатар кездеседі.'
+      },
+      {
+        num: 7,
+        title: 'Харди–Вайнберг заңы (Генетикалық тепе-теңдік)',
+        author: 'Г. Харди және В. Вайнберг (1908 ж.)',
+        cat: 'Генетика',
+        formula: 'p + q = 1   |   p² + 2pq + q² = 1',
+        essence: 'Сыртқы орта факторларының (мутация, сұрыпталу, көші-қон) әсері болмаған жағдайда, еркін шағылысатын (панмиксиялық) ірі популяцияда аллельдер мен генотиптер жиілігі ұрпақтан-ұрпаққа тұрақты сақталады.',
+        example: 'Рецессивті ауру (aa = q²) популяцияда 1% (0,01) кездессе, q = 0,1, p = 0,9, ал сау тасымалдаушылар (2pq) = 18% болады.'
+      },
+      {
+        num: 8,
+        title: 'Чаргафф ережесі (Комплементарлық заңдылығы)',
+        author: 'Эрвин Чаргафф (1950 ж.)',
+        cat: 'Эволюция & Цитология',
+        formula: 'А = Т,   Г = Ц   |   (А + Г) / (Т + Ц) = 1',
+        essence: 'Кез келген түрдің қос тізбекті ДНҚ молекуласында аденин (А) мөлшері тиминге (Т), ал гуанин (Г) мөлшері цитозинге (Ц) тең; пуриндік негіздер қосындысы пиримидиндік негіздерге тең.',
+        example: 'Егер ДНҚ-да А = 22% болса, онда Т = 22%, ал Г = Ц = (100% − 44%) / 2 = 28% болады.'
+      },
+      {
+        num: 9,
+        title: 'Жасуша теориясының негізгі қағидалары',
+        author: 'М. Шлейден, Т. Шванн (1839 ж.) және Р. Вирхов (1858 ж.)',
+        cat: 'Эволюция & Цитология',
+        formula: 'Omnis cellula e cellula (Әрбір жасуша жасушадан)',
+        essence: 'Барлық тірі ағзалар жасушалардан тұрады; жасуша — тіршіліктің ең кіші құрылымдық және қызметтік бірлігі; жаңа жасушалар тек аналық жасушаның бөлінуі арқылы пайда болады.',
+        example: 'Вирустар — жасушасыз тіршілік формасы болғандықтан, жасуша теориясынан тыс ерекше топқа жатады.'
+      },
+      {
+        num: 10,
+        title: 'Биогенетикалық заң (Геккель–Мюллер заңы)',
+        author: 'Фриц Мюллер және Эрнст Геккель (1864–1866 жж.)',
+        cat: 'Эволюция & Цитология',
+        formula: 'Онтогенез — филогенездің қысқаша қайталануы',
+        essence: 'Әрбір дараның жеке дамуы (онтогенезі) сол түрдің тарихи эволюциялық даму жолының (филогенезінің) негізгі кезеңдерін қысқаша және жылдам қайталайды.',
+        example: 'Адам мен барлық омыртқалылар ұрығының ерте сатысында желбезек саңылаулары мен құйрықтың болуы олардың суда тіршілік еткен арғы тектерін дәлелдейді.'
+      },
+      {
+        num: 11,
+        title: 'Северцовтың эволюцияның басты бағыттары заңы',
+        author: 'Алексей Николаевич Северцов (1925 ж.)',
+        cat: 'Эволюция & Цитология',
+        formula: 'Биологиялық прогресс = Ароморфоз + Идиоадаптация + Дегенерация',
+        essence: 'Биологиялық прогреске жетудің 3 негізгі жолы бар: ароморфоз (құрылымның жалпы күрделенуі), идиоадаптация (нақты ортаға жеке бейімделу) және жалпы дегенерация (қарапайымдану).',
+        example: 'Өкпенің пайда болуы — ароморфоз; құстар тұмсығының әртүрлілігі — идиоадаптация; паразит құрттарда асқорыту жүйесінің жойылуы — дегенерация.'
+      },
+      {
+        num: 12,
+        title: 'Линдеманның 10% ережесі (Экологиялық пирамида)',
+        author: 'Раймонд Линдеман (1942 ж.)',
+        cat: 'Экология',
+        formula: 'Продуцент (100%) → I Консумент (10%) → II Консумент (1%)',
+        essence: 'Қоректік тізбектегі бір трофикалық деңгейден келесі деңгейге өткен кезде энергия мен биомассаның тек 10%-ы ғана сіңіріледі, ал 90%-ы жылу ретінде және тыныс алуға жұмсалады.',
+        example: 'Бүркіттің массасын 1 кг арттыру үшін: 10 кг жылан → 100 кг бақа → 1000 кг шегіртке → 10 000 кг өсімдік биомассасы қажет.'
+      },
+      {
+        num: 13,
+        title: 'Либихтің минимум заңы (Шектеуші фактор)',
+        author: 'Юстус фон Либих (1840 ж.)',
+        cat: 'Экология',
+        formula: 'Төзімділік = Ең аз (минимум) мөлшердегі факторға тәуелді',
+        essence: 'Ағзаның тіршілік әрекеті мен өнімділігі оптималды факторлармен емес, қажетті мөлшерден ең аз (минимумда) тұрған шектеуші экологиялық фактормен анықталады.',
+        example: 'Топырақта барлық элементтер жеткілікті болса да, тек азот (немесе су) жетіспесе, өсімдіктің өсуі дәл сол жетіспейтін элементке тәуелді тежеледі.'
+      },
+      {
+        num: 14,
+        title: 'Шелфордтың толеранттылық (төзімділік) заңы',
+        author: 'Виктор Эрнест Шелфорд (1913 ж.)',
+        cat: 'Экология',
+        formula: 'Минимум ← Оптимум аймағы → Максимум',
+        essence: 'Кез келген экологиялық фактордың тек жетіспеушілігі (минимумы) ғана емес, сонымен қатар шамадан тыс артық болуы (максимумы) да ағза тіршілігін шектей алады.',
+        example: 'Өсімдікке судың мүлде болмауы (құрғақшылық) қаншалықты зиян болса, шамадан тыс көп болуы (тамырдың шіруі) соншалықты қауіпті.'
+      },
+      {
+        num: 15,
+        title: 'Бергман ережесі (Дене мөлшері заңы)',
+        author: 'Карл Бергман (1847 ж.)',
+        cat: 'Экология',
+        formula: 'Суық климат (солтүстік) = Дене мөлшері ІРІ',
+        essence: 'Бір түрге немесе жақын туыс түрлерге жататын жылықанды (гомойотермді) жануарлардың суық аймақтарда тіршілік ететін даралары жылы аймақтардағы дараларға қарағанда ірі денелі болады.',
+        example: 'Ақ аю мен Сібір жолбарысы оңтүстіктегі Малай аюы мен Бенгал жолбарысына қарағанда әлдеқайда ірі (жылуды үнемдеу бейімділігі).'
+      },
+      {
+        num: 16,
+        title: 'Аллен ережесі (Дененің шығыңқы бөліктері заңы)',
+        author: 'Джоэль Азаф Аллен (1877 ж.)',
+        cat: 'Экология',
+        formula: 'Суық климат = Құлақ, құйрық, аяқтары ҚЫСҚА',
+        essence: 'Суық климатта тіршілік ететін жылықанды жануарлардың денесінің шығыңқы бөліктері (құлақ қалқаны, құйрығы, тұмсығы, аяқтары) жылы аймақтардағы туыстарына қарағанда қысқа болады.',
+        example: 'Поляр түлкісінің (песец) құлағы өте кішкентай, кәдімгі түлкінің құлағы орташа, ал шөлдегі фенек түлкісінің құлағы өте үлкен.'
+      }
+    ];
+
+    function filterLawCategory(cat, btnEl) {
+      currentLawCat = cat;
+      document.querySelectorAll('.law-cat-btn').forEach(b => {
+        b.classList.remove('active', 'bg-inkDark', 'text-white');
+        b.classList.add('bg-sageBg', 'text-inkDark');
+      });
+      if (btnEl) {
+        btnEl.classList.add('active', 'bg-inkDark', 'text-white');
+        btnEl.classList.remove('bg-sageBg', 'text-inkDark');
+      }
+      renderBiologyLaws();
+    }
+
+    function renderBiologyLaws() {
+      const q = (document.getElementById('lawsSearchInput')?.value || '').trim().toLowerCase();
+      const filtered = biologyLaws16.filter(law => {
+        const catOk = currentLawCat === 'all' || law.cat === currentLawCat;
+        const textOk = !q ||
+          law.title.toLowerCase().includes(q) ||
+          law.author.toLowerCase().includes(q) ||
+          law.formula.toLowerCase().includes(q) ||
+          law.essence.toLowerCase().includes(q) ||
+          law.example.toLowerCase().includes(q);
+        return catOk && textOk;
+      });
+
+      const badge = document.getElementById('lawsCountBadge');
+      if (badge) badge.textContent = `Көрсетілуде: ${filtered.length} / ${biologyLaws16.length} заң`;
+
+      const grid = document.getElementById('biologyLawsGrid');
+      if (grid) {
+        grid.innerHTML = filtered.map((law, idx) => `
+          <div style="animation-delay:${idx * 20}ms" class="card-stagger organic-card shimmer-hover rounded-3xl p-5 sm:p-6 flex flex-col justify-between space-y-3.5 border-l-4 ${law.cat === 'Генетика' ? 'border-l-roseAccent' : law.cat === 'Экология' ? 'border-l-sageMain' : 'border-l-purple-600'}">
+            <div class="space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-xl ${law.cat === 'Генетика' ? 'bg-blushPink text-deepRose' : law.cat === 'Экология' ? 'bg-sageSoft text-sageDark' : 'bg-purple-100 text-purple-900'} text-[11px] font-extrabold">
+                  #${law.num} • ${law.cat}
+                </span>
+                <span class="text-xs font-bold text-inkMuted">${law.author}</span>
+              </div>
+              <h4 class="text-base sm:text-lg font-extrabold text-inkDark leading-snug">${law.title}</h4>
+              <div class="p-2.5 rounded-2xl bg-warmSand border border-sageSoft font-mono text-xs font-extrabold text-deepRose overflow-x-auto">
+                ${law.formula}
+              </div>
+              <p class="text-xs sm:text-sm text-inkDark leading-relaxed text-justify">${law.essence}</p>
+            </div>
+            <div class="p-3 rounded-2xl bg-sageBg/80 border border-sageSoft text-xs text-inkMuted leading-relaxed">
+              <span class="font-extrabold text-sageDark">📌 ҰБТ мысалы: </span>${law.example}
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function loadLawsToFlashcards() {
+      flashcardsData = biologyLaws16.map(law => ({
+        cat: `Заңдар • ${law.cat}`,
+        front: `${law.title} (${law.author}) — негізгі мәні қандай?`,
+        back: `${law.essence} [${law.formula}]`
+      }));
+      currentCardIdx = 0;
+      learnedCardsSet.clear();
+      document.getElementById('deckSourceLabel').textContent = `Биологиялық Заңдар (${flashcardsData.length} заң)`;
+      renderFlashcard();
+      switchTab('cards');
+    }
+
+    renderBiologyLaws();
+
+    // ===========================================================
+    // 12.5 COMPLETE BIOLOGY GLOSSARY / TERMS (126 TERMS FROM А TO Я)
+    // ===========================================================
+    let currentTermCat = 'all';
+    let currentTermLetter = 'ALL';
+
+    const biologyTermsDictionary = [
+      // А
+      { term: 'Абиотикалық факторлар', cat: 'Эволюция & Экология', def: 'Өлі табиғат компоненттері мен құбылыстарының (температура, жарық, ылғалдылық, қысым, топырақ құрамы) тірі ағзаларға тигізетін әсері.' },
+      { term: 'Автотрофтар', cat: 'Эволюция & Экология', def: 'Күн сәулесінің (фототрофтар) немесе химиялық реакциялардың (хемотрофтар) энергиясын пайдаланып, бейорганикалық заттардан органикалық зат түзетін ағзалар (өсімдіктер, цианобактериялар).' },
+      { term: 'Агглютинация', cat: 'Анатомия & Физиология', def: 'Қан құю кезінде сәйкес келмейтін қан топтарының (агглютиноген мен агглютининнің) кездесуінен эритроциттердің бір-біріне жабысып, тұнбаға түсуі.' },
+      { term: 'Адаптация (Бейімделу)', cat: 'Эволюция & Экология', def: 'Тірі ағзалардың нақты тіршілік ортасының жағдайларына эволюция барысында құрылымдық, физиологиялық және мінез-құлықтық бейімделуі.' },
+      { term: 'Аккомодация', cat: 'Анатомия & Физиология', def: 'Көзбұршақтың қисықтығын (дөңестігін) өзгерту арқылы көздің әртүрлі қашықтықтағы заттарды анық көруге бейімделу қабілеті.' },
+      { term: 'Аксон', cat: 'Анатомия & Физиология', def: 'Нейронның жүйке импульсін жасуша денесінен (сомадан) басқа нейрондарға немесе жұмысшы мүшелерге өткізетін ұзын, тармақталмаған өсіндісі.' },
+      { term: 'Акросома', cat: 'Цитология & Генетика', def: 'Сперматозоид басының алдыңғы ұшында орналасқан, Гольджи аппаратынан түзілген ферментті көпіршік; ұрықтану кезінде жұмыртқа қабығын ерітеді.' },
+      { term: 'Алғашқы зәр', cat: 'Анатомия & Физиология', def: 'Бүйрек нефронының Шумлянский–Боумен капсуласында қан плазмасының сүзілуі (фильтрация) нәтижесінде тәулігіне 150–180 л мөлшерде түзілетін сұйықтық.' },
+      { term: 'Аллельді гендер', cat: 'Цитология & Генетика', def: 'Гомологты хромосомалардың бірдей локустарында (орындарында) орналасқан және бір белгінің баламалы көрінісін анықтайтын жұп гендер (мысалы, А және а).' },
+      { term: 'Альвеола', cat: 'Анатомия & Физиология', def: 'Өкпенің тыныс алу бронхиолаларының ұшында орналасқан, капиллярлармен торланған, газ алмасу жүретін бір қабатты эпителийлі көпіршіктер.' },
+      { term: 'Амитоз', cat: 'Цитология & Генетика', def: 'Бөліну ұршығы түзілмей және хромосомалар спиральданбай, интерфазалық ядроның тікелей екіге бөлінуі.' },
+      { term: 'Анабиоз', cat: 'Эволюция & Экология', def: 'Қолайсыз орта жағдайларында (қатты аяз, құрғақшылық) ағзадағы зат алмасудың уақытша толық дерлік баяулап, тіршілік белгілерінің көрінбеу күйі.' },
+      { term: 'Аналогиялық мүшелер', cat: 'Эволюция & Экология', def: 'Шығу тегі мен ішкі құрылысы әртүрлі, бірақ атқаратын қызметі ұқсас мүшелер (мысалы, құстың қанаты мен көбелектің қанаты — конвергенция нәтижесі).' },
+      { term: 'Антиген', cat: 'Анатомия & Физиология', def: 'Ағзаға енгенде иммундық жауап тудырып, өзіне қарсы арнайы антиденелер түзілуіне әсер ететін бөгде макромолекулалар (микроб, вирус, бөгде нәруыз).' },
+      { term: 'Антидене (Иммуноглобулин)', cat: 'Анатомия & Физиология', def: 'В-лимфоциттер (плазмалық жасушалар) бөгде антигендерді танып, залалсыздандыру үшін өндіретін арнайы қорғаныш нәруыздары.' },
+      { term: 'Антикодон', cat: 'Цитология & Генетика', def: 'Тасымалдаушы РНҚ (т-РНҚ) молекуласының төбесінде орналасқан, а-РНҚ-дағы кодонға комплементарлы 3 нуклеотидтен тұратын триплет.' },
+      { term: 'Антропогенез', cat: 'Эволюция & Экология', def: 'Адамның шығу тегін, тарихи-эволюциялық қалыптасу кезеңдерін (австралопитек, питекантроп, неандерталь, кроманьон) зерттейтін ілім.' },
+      { term: 'Ароморфоз', cat: 'Эволюция & Экология', def: 'Ағзалардың құрылым деңгейін күрделендіріп, тіршілік әрекетін жалпы көтеретін ірі эволюциялық өзгеріс (мысалы, өкпенің, төрт қуысты жүректің, гүл мен тұқымның пайда болуы).' },
+      { term: 'Артериялар', cat: 'Анатомия & Физиология', def: 'Қанды жүректен алып шығып, барлық мүшелер мен ұлпаларға тарататын қалың серпімді қабырғалы қантамырлар.' },
+      { term: 'Атавизм', cat: 'Эволюция & Экология', def: 'Жекелеген дараларда арғы ата-тектеріне тән болған белгілердің қайталануы (мысалы, адамның құйрықты болып тууы, қалың түктілік, көп емшектілік).' },
+      { term: 'Аутосомалар', cat: 'Цитология & Генетика', def: 'Жыныстық хромосомалардан басқа, еркек пен әйел ағзасында бірдей болатын дене хромосомалары (адамда 22 жұп = 44 аутосома).' },
+      { term: 'Аутофагия', cat: 'Цитология & Генетика', def: 'Жасушаның өз ішіндегі ескірген, тозған немесе зақымданған органоидтарын лизосома ферменттері арқылы қорытып жою үдерісі.' },
+      { term: 'Аэробтар', cat: 'Цитология & Генетика', def: 'Тіршілік әрекеті мен энергия өндіруі үшін бос молекулалық оттегіні (O₂) қажет ететін ағзалар.' },
+
+      // Б
+      { term: 'Бактериофаг', cat: 'Ботаника & Зоология', def: 'Бактерия жасушаларының ішіне еніп, оларды ерітіп (лизис) көбейетін арнайы вирустар тобы.' },
+      { term: 'Бинарлы номенклатура', cat: 'Эволюция & Экология', def: 'К. Линней енгізген әрбір түрді екі сөзбен (біріншісі — туыс атауы, екіншісі — түр эпитеті) латын тілінде атау жүйесі.' },
+      { term: 'Биогеоценоз', cat: 'Эволюция & Экология', def: 'Жер бетінің біртекті аумағында тіршілік ететін тірі ағзалар (биоценоз) мен өлі табиғат факторларының (биотоп) зат және энергия алмасу арқылы біріккен тұрақты жүйесі (В.Н. Сукачев).' },
+      { term: 'Биополимерлер', cat: 'Цитология & Генетика', def: 'Кіші молекулалы мономерлерден тұратын тірі ағзалардың жоғары молекулалы органикалық қосылыстары (нәруыздар, нуклеин қышқылдары, полисахаридтер).' },
+      { term: 'Биосфера', cat: 'Эволюция & Экология', def: 'Жер шарының тірі ағзалар мекендейтін және олардың тіршілік әрекеті әсер ететін ерекше қабығы (Э. Зюсс терминді енгізді, В.И. Вернадский ілімді жасады).' },
+      { term: 'Биотикалық факторлар', cat: 'Эволюция & Экология', def: 'Тірі ағзалардың бір-біріне тигізетін әсерлері (симбиоз, мутуализм, комменсализм, паразитизм, жыртқыштық, бәсекелестік).' },
+      { term: 'Бластула', cat: 'Ботаника & Зоология', def: 'Ұрықтың бөлшектенуі нәтижесінде түзілетін, ішінде бластоцель қуысы бар бір қабатты көпжасушалы ұрық сатысы.' },
+
+      // В
+      { term: 'Вакуоль', cat: 'Цитология & Генетика', def: 'Өсімдік және саңырауқұлақ жасушаларында болатын, іші жасуша шырынына толы, тонопласт мембранасымен қоршалған бір мембраналы органоид.' },
+      { term: 'Вакцина', cat: 'Анатомия & Физиология', def: 'Әлсіретілген немесе өлтірілген ауру қоздырғыштарынан дайындалатын, ағзада жасанды белсенді иммунитет қалыптастыратын препарат.' },
+      { term: 'Вегетативті көбею', cat: 'Ботаника & Зоология', def: 'Өсімдіктердің өсу мүшелері (тамыр, сабақ, жапырақ, түйнек, пиязшық, мұртша) арқылы жыныссыз көбею тәсілі.' },
+      { term: 'Веналар', cat: 'Анатомия & Физиология', def: 'Қанды мүшелер мен ұлпалардан жүрекке қарай алып келетін, ішінде қанның кері ағуына жол бермейтін қақпақшалары бар тамырлар.' },
+      { term: 'Вирустар', cat: 'Ботаника & Зоология', def: 'Жасушасыз құрылымды, тек тірі жасуша ішінде көбейетін (облигатты жасушаішілік паразит), ДНҚ немесе РНҚ мен капсидтен тұратын тіршілік формасы.' },
+
+      // Г
+      { term: 'Гамета', cat: 'Цитология & Генетика', def: 'Хромосома жиынтығы гаплоидты (n) болатын жетілген жыныс жасушасы (жұмыртқа жасушасы және сперматозоид).' },
+      { term: 'Гаметофит', cat: 'Ботаника & Зоология', def: 'Өсімдіктердің даму цикліндегі гаметалар түзетін гаплоидты (n) жынысты ұрпағы (мүктерде басым ұрпақ).' },
+      { term: 'Гаструла', cat: 'Ботаника & Зоология', def: 'Ұрықтың екі (эктодерма, энтодерма) немесе үш (мезодерма қосылады) ұрық жапырақшасынан тұратын даму кезеңі.' },
+      { term: 'Гемоглобин', cat: 'Анатомия & Физиология', def: 'Эритроциттер құрамында болатын, құрамында темір (Fe²⁺) ионы бар, өкпеден ұлпаларға оттегі (O₂) тасымалдайтын күрделі нәруыз.' },
+      { term: 'Гемолиз', cat: 'Цитология & Генетика', def: 'Гипотониялық ерітіндіде судың ішке көп енуінен эритроцит қабықшасының жарылып, гемоглобиннің плазмаға шығуы.' },
+      { term: 'Гемофилия', cat: 'Цитология & Генетика', def: 'Қанның ұйымауымен сипатталатын, Х-хромосомамен тіркесіп тұқым қуалайтын рецессивті тұқым қуалайтын ауру.' },
+      { term: 'Ген', cat: 'Цитология & Генетика', def: 'Бір нәруыз молекуласының немесе РНҚ-ның құрылымы туралы ақпаратты сақтайтын ДНҚ молекуласының белгілі бір бөлігі (тұқым қуалау бірлігі).' },
+      { term: 'Генетикалық код', cat: 'Цитология & Генетика', def: 'Нуклеин қышқылдарындағы (ДНҚ, а-РНҚ) нуклеотидтер реттілігінің нәруыздағы аминқышқылдар реттілігіне сәйкестік жүйесі (триплетті, әмбебап, артықтығы бар).' },
+      { term: 'Генотип', cat: 'Цитология & Генетика', def: 'Ағзаның барлық гендерінің жиынтығы (ата-анасынан алған тұқым қуалау ақпараты).' },
+      { term: 'Гетерозиготалы ағза', cat: 'Цитология & Генетика', def: 'Гомологты хромосомаларында бір белгінің әртүрлі аллельдері (Aa) бар ағза; ұрпағында белгілердің ажырауын береді.' },
+      { term: 'Гетеротрофтар', cat: 'Эволюция & Экология', def: 'Дайын органикалық заттармен қоректенетін ағзалар (жануарлар, саңырауқұлақтар, паразит және сапрофит бактериялар).' },
+      { term: 'Гидролиз', cat: 'Цитология & Генетика', def: 'Су молекуласының қосылуы арқылы күрделі биополимерлердің (крахмал, нәруыз, май) мономерлерге ыдырау реакциясы.' },
+      { term: 'Гликоген', cat: 'Цитология & Генетика', def: 'Жануарлар мен саңырауқұлақтар жасушасында (әсіресе бауыр мен бұлшықетте) қорға жиналатын полисахарид («жануар крахмалы»).' },
+      { term: 'Гликолиз', cat: 'Цитология & Генетика', def: 'Жасуша цитоплазмасында оттегінің қатысуынсыз 1 молекула глюкозаның 2 молекула пирожүзім қышқылына (ПЖҚ) дейін ыдырап, 2 АТФ түзілу кезеңі.' },
+      { term: 'Гомеостаз', cat: 'Анатомия & Физиология', def: 'Сыртқы ортаның өзгерістеріне қарамастан ағзаның ішкі ортасының (қан қысымы, температура, pH, глюкоза деңгейі) тұрақтылығын сақтау қабілеті.' },
+      { term: 'Гомологтық мүшелер', cat: 'Эволюция & Экология', def: 'Шығу тегі мен ұрықтық дамуы бірдей, бірақ әртүрлі орта жағдайына бейімделу нәтижесінде қызметі өзгерген мүшелер (мысалы, адам қолы, жарқанат қанаты, кит жүзбеқанаты — дивергенция нәтижесі).' },
+      { term: 'Гормондар', cat: 'Анатомия & Физиология', def: 'Ішкі секреция бездері (эндокриндік жүйе) өндіретін, тікелей қанға бөлініп, ағза қызметін гуморальдық жолмен реттейтін биологиялық белсенді заттар.' },
+
+      // Д
+      { term: 'Денатурация', cat: 'Цитология & Генетика', def: 'Жоғары температура, қышқыл немесе ауыр металл тұздары әсерінен нәруыздың табиғи екіншілік, үшіншілік және төртіншілік құрылымының бұзылуы.' },
+      { term: 'Дендрит', cat: 'Анатомия & Физиология', def: 'Нейронның жүйке импульсін рецепторлардан немесе басқа нейрондардан қабылдап, жасуша денесіне жеткізетін қысқа, тармақталған өсіндісі.' },
+      { term: 'Дивергенция', cat: 'Эволюция & Экология', def: 'Бір ортақ ата-тектен тараған туыстас түрлердің әртүрлі тіршілік ортасына бейімделу барысында белгілерінің ажырауы.' },
+      { term: 'Диффузия', cat: 'Цитология & Генетика', def: 'Зат молекулаларының концентрациясы жоғары аймақтан концентрациясы төмен аймаққа АТФ энергиясын жұмсамай өздігінен өтуі.' },
+      { term: 'ДНҚ (Дезоксирибонуклеин қышқылы)', cat: 'Цитология & Генетика', def: 'Тұқым қуалау ақпаратын сақтайтын және ұрпақтан-ұрпаққа беретін қос тізбекті спираль пішінді биополимер (мономері — нуклеотид).' },
+      { term: 'Доминантты белгі', cat: 'Цитология & Генетика', def: 'Бірінші ұрпақ буындарында (F₁) басымдық көрсетіп, рецессивті аллельдің көрінуін басып тастайтын белгі (A).' },
+
+      // Е – Ж
+      { term: 'Екіншілік зәр', cat: 'Анатомия & Физиология', def: 'Нефрон өзекшелерінде су мен пайдалы заттардың қанға қайта сіңірілуінен (реабсорбция) кейін түзілетін, тәулігіне 1.5 л бөлінетін соңғы зәр.' },
+      { term: 'Жасуша теориясы', cat: 'Цитология & Генетика', def: 'Барлық тірі ағзалардың жасушалардан тұратынын және әрбір жасуша тек аналық жасушаның бөлінуінен пайда болатынын дәлелдейтін ілім (Шлейден, Шванн, Вирхов).' },
+      { term: 'Жыныстық сұрыпталу', cat: 'Эволюция & Экология', def: 'Бір жыныс дараларының екінші жыныс дараларын таңдауына немесе бәсекелестігіне негізделген табиғи сұрыпталудың ерекше түрі (Ч. Дарвин).' },
+
+      // З – И
+      { term: 'Зигота', cat: 'Цитология & Генетика', def: 'Аналық жұмыртқа жасушасы (n) мен аталық сперматозоидтың (n) қосылуы нәтижесінде түзілген диплоидты (2n) ұрықтанған жасуша.' },
+      { term: 'Идиоадаптация', cat: 'Эволюция & Экология', def: 'Ағзалардың құрылым деңгейін күрделендірмей-ақ, нақты тіршілік ортасына бейімделуін қамтамасыз ететін ұсақ эволюциялық өзгерістер (мысалы, құстар тұмсығының әртүрлілігі).' },
+      { term: 'Иммунитет', cat: 'Анатомия & Физиология', def: 'Ағзаның жұқпалы ауру қоздырғыштарынан және генетикалық бөгде заттардан қорғану қабілеті (жасушалық және гуморальдық).' },
+      { term: 'Инстинкт', cat: 'Анатомия & Физиология', def: 'Белгілі бір тітіркендіргішке жауап ретінде пайда болатын туа біткен күрделі шартсыз рефлекстер тізбегі.' },
+      { term: 'Интерфаза', cat: 'Цитология & Генетика', def: 'Жасушаның екі бөліну аралығындағы дайындық кезеңі (G₁, S — ДНҚ репликациясы, G₂ сатыларынан тұрады).' },
+
+      // К – Қ
+      { term: 'Камбий', cat: 'Ботаника & Зоология', def: 'Қосжарнақты өсімдіктер мен ашықтұқымдылардың сабағы мен тамырының жуандап өсуін қамтамасыз ететін түзуші ұлпа (меристема).' },
+      { term: 'Капиллярлар', cat: 'Анатомия & Физиология', def: 'Артериялар мен веналарды жалғастыратын, қабырғасы бір қабатты эндотелий жасушаларынан тұратын, зат және газ алмасу жүретін ең жіңішке қантамырлар.' },
+      { term: 'Кариотип', cat: 'Цитология & Генетика', def: 'Белгілі бір биологиялық түрдің сомалық жасушаларына тән хромосомалардың саны, мөлшері және пішінінің толық жиынтығы (адамда 46).' },
+      { term: 'Катаболизм (Диссимиляция)', cat: 'Цитология & Генетика', def: 'Күрделі органикалық заттардың қарапайым заттарға ыдырап, АТФ түрінде энергия бөлінуімен жүретін энергетикалық алмасу.' },
+      { term: 'Комменсализм', cat: 'Эволюция & Экология', def: 'Бірге тіршілік ететін екі түрдің біреуі пайда көріп, екіншісіне ешқандай зиян да, пайда да тигізбейтін симбиоз түрі (мысалы, акула мен жабысқақ балық).' },
+      { term: 'Комплементарлық', cat: 'Цитология & Генетика', def: 'ДНҚ мен РНҚ тізбектерінде азотты негіздердің қатаң сәйкестікпен жұптасу принципі (ДНҚ-да А=Т, Г≡Ц; РНҚ-да А=У, Г≡Ц).' },
+      { term: 'Конвергенция', cat: 'Эволюция & Экология', def: 'Шығу тегі әртүрлі, туыс емес ағзалардың бірдей тіршілік ортасында өмір сүруіне байланысты сыртқы пішіні мен мүшелерінің ұқсас болып қалыптасуы (акула, ихтиозавр, дельфин).' },
+      { term: 'Консументтер', cat: 'Эволюция & Экология', def: 'Экожүйеде дайын органикалық заттарды тұтынатын гетеротрофты ағзалар (I реттік — шөпқоректілер, II–III реттік — жыртқыштар).' },
+      { term: 'Кроссинговер', cat: 'Цитология & Генетика', def: 'Мейоздың I профазасында конъюгацияланған гомологты хромосомалардың сәйкес бөліктерімен алмасу үдерісі (комбинативтік өзгергіштік көзі).' },
+      { term: 'Ксилема (Сүрек)', cat: 'Ботаника & Зоология', def: 'Өсімдік тамырынан сіңірілген су мен минералды тұздарды жоғары қарай (жапыраққа) өткізетін өткізгіш ұлпа түтіктері.' },
+      { term: 'Қосарлы ұрықтану', cat: 'Ботаника & Зоология', def: 'Тек гүлді (жабықтұқымды) өсімдіктерге тән ұрықтану: бір спермий жұмыртқа жасушасымен қосылып зигота (2n), екінші спермий орталық жасушамен қосылып эндосперм (3n) түзеді (С.Г. Навашин, 1898).' },
+
+      // Л – М
+      { term: 'Лейкоциттер', cat: 'Анатомия & Физиология', def: 'Ядросы бар, амёба тәрізді қозғала алатын, ағзаны микробтар мен бөгде денелерден фагоцитоз және антидене түзу арқылы қорғайтын ақ қан жасушалары.' },
+      { term: 'Лизосома', cat: 'Цитология & Генетика', def: 'Құрамында 40-тан астам асқорыту (гидролиздік) ферменттері бар, жасушаішілік қорытуды жүзеге асыратын бір мембраналы органоид.' },
+      { term: 'Мезодерма', cat: 'Ботаника & Зоология', def: 'Көпжасушалы жануарлар ұрығының ортаңғы ұрық жапырақшасы; одан бұлшықет, қаңқа, қанайналым, зәр шығару және жыныс жүйелері дамиды.' },
+      { term: 'Мейоз', cat: 'Цитология & Генетика', def: 'Жыныс жасушаларының (гаметалардың) түзілуі кезінде хромосома саны екі есе азаятын (2n → n) редукциялық бөліну әдісі.' },
+      { term: 'Метаболизм (Зат алмасу)', cat: 'Цитология & Генетика', def: 'Тірі ағзада жүретін барлық химиялық реакциялардың — пластикалық (анаболизм) және энергетикалық (катаболизм) алмасулардың жиынтығы.' },
+      { term: 'Микориза (Саңырауқұлақтамыр)', cat: 'Ботаника & Зоология', def: 'Жоғары сатыдағы өсімдік тамыры мен топырақ саңырауқұлағы жіпшелерінің (гифаларының) өзара тиімді селбесуі (мутуализм).' },
+      { term: 'Мимикрия (Еліктеу)', cat: 'Эволюция & Экология', def: 'Қорғансыз жануарлардың пішіні мен реңі жағынан улы немесе қауіпті түрлерге ұқсап бейімделуі.' },
+      { term: 'Митоз', cat: 'Цитология & Генетика', def: 'Сомалық (дене) жасушалардың хромосома жиынтығын өзгертпей (2n → 2n) бөлінуінің негізгі әдісі (Профаза, Метафаза, Анафаза, Телофаза).' },
+      { term: 'Митохондрия', cat: 'Цитология & Генетика', def: 'Қос мембраналы, ішкі мембранасы кристалдар түзетін, өзіндік сақиналы ДНҚ-сы бар, АТФ синтездейтін «жасушаның энергетикалық станциясы».' },
+      { term: 'Мутация', cat: 'Цитология & Генетика', def: 'Тұқым қуалау материалының (гендер, хромосомалар немесе геном) кенеттен өзгеруі нәтижесінде пайда болатын тұқым қуалайтын өзгергіштік.' },
+      { term: 'Мутуализм', cat: 'Эволюция & Экология', def: 'Екі түрлі ағзаның біріне-бірі өзара тиімді жағдай жасап, бір-бірінсіз тіршілік ете алмайтын селбесу түрі (мысалы, бұршақ тұқымдастар мен түйнек бактериялары).' },
+
+      // Н – О
+      { term: 'Нейрон', cat: 'Анатомия & Физиология', def: 'Денеден (сома), қысқа дендриттерден және ұзын аксоннан тұратын жүйке ұлпасының негізгі құрылымдық-қызметтік жасушасы.' },
+      { term: 'Нефрон', cat: 'Анатомия & Физиология', def: 'Бүйректің зәр түзу қызметін атқаратын құрылымдық және функционалдық бірлігі (әр бүйректе ~1 млн нефрон болады).' },
+      { term: 'Онтогенез', cat: 'Ботаника & Зоология', def: 'Ағзаның ұрықтанған сәтінен (зиготадан) бастап тіршілігінің соңына дейінгі жеке дамуы (эмбриондық және постэмбриондық кезеңдер).' },
+      { term: 'Осмос', cat: 'Цитология & Генетика', def: 'Еріткіштің (судың) жартылай өткізгіш мембрана арқылы еріген зат концентрациясы төмен ортадан концентрациясы жоғары ортаға өтуі.' },
+
+      // П – Р
+      { term: 'Партеногенез', cat: 'Ботаника & Зоология', def: 'Жаңа дараның ұрықтанбаған жұмыртқа жасушасынан дамуымен сипатталатын жынысты көбеюдің ерекше түрі (бал аралары, құмырсқалар, бітелер).' },
+      { term: 'Перистальтика', cat: 'Анатомия & Физиология', def: 'Өңеш, асқазан және ішек қабырғаларындағы бірыңғай салалы бұлшықеттердің толқын тәрізді жиырылып, асты жылжытуы.' },
+      { term: 'Пиноцитоз', cat: 'Цитология & Генетика', def: 'Жасушаның плазмалық мембрана арқылы сұйық тамшылар мен еріген ірі молекулаларды жұту үдерісі.' },
+      { term: 'Плазмолиз', cat: 'Цитология & Генетика', def: 'Гипертониялық ерітіндіге салынған өсімдік жасушасынан судың сыртқа шығуы салдарынан цитоплазманың жасуша қабырғасынан ажырап жиырылуы.' },
+      { term: 'Популяция', cat: 'Эволюция & Экология', def: 'Бір түрге жататын, белгілі бір аумақты ұзақ уақыт мекендейтін, өзара еркін шағылыса алатын даралар тобы (эволюцияның ең кіші бірлігі).' },
+      { term: 'Продуценттер', cat: 'Эволюция & Экология', def: 'Күн энергиясын пайдаланып, бейорганикалық заттардан органикалық зат түзетін автотрофты ағзалар (жасыл өсімдіктер).' },
+      { term: 'Прокариоттар', cat: 'Цитология & Генетика', def: 'Қалыптасқан ядросы және мембраналы органоидтары жоқ, тұқым қуалау ақпараты цитоплазмада (нуклеоидта) орналасқан ежелгі ағзалар (бактериялар, археялар).' },
+      { term: 'Редуценттер', cat: 'Эволюция & Экология', def: 'Өлі органикалық қалдықтарды бейорганикалық (минералды) заттарға дейін ыдырататын сапрофит бактериялар мен саңырауқұлақтар.' },
+      { term: 'Репликация', cat: 'Цитология & Генетика', def: 'Интерфазаның S-кезеңінде ДНҚ-полимераза ферментінің қатысуымен аналық ДНҚ молекуласының екі еселену үдерісі.' },
+      { term: 'Рефлекс', cat: 'Анатомия & Физиология', def: 'Ағзаның ішкі немесе сыртқы тітіркендіргіштерге орталық жүйке жүйесінің қатысуымен қайтаратын жауап реакциясы.' },
+      { term: 'Рибосома', cat: 'Цитология & Генетика', def: 'р-РНҚ мен нәруыздан тұратын, аминқышқылдардан нәруыз молекуласын синтездейтін (трансляция) мембранасыз органоид.' },
+      { term: 'Рудименттер', cat: 'Эволюция & Экология', def: 'Ата-тектерінде белсенді қызмет атқарған, ал қазіргі ағзаларда бастапқы маңызын жойып, қалдық түрінде сақталған мүшелер (адамдағы соқырішек өсіндісі, құйымшақ, үшінші қабақ).' },
+
+      // С – Т
+      { term: 'Синапс', cat: 'Анатомия & Физиология', def: 'Бір нейронның аксоны мен келесі нейронның немесе жұмысшы мүше жасушасының түйісіп, жүйке импульсін медиатрлар арқылы өткізетін аймағы.' },
+      { term: 'Спорофит', cat: 'Ботаника & Зоология', def: 'Өсімдіктердің тіршілік цикліндегі споралар түзетін диплоидты (2n) жыныссыз ұрпағы (қырықжапырақ, ашық- және жабықтұқымдыларда басым).' },
+      { term: 'Сурфактант', cat: 'Анатомия & Физиология', def: 'Өкпе альвеолаларының ішкі бетін қаптап, тыныс шығарғанда олардың бір-біріне қабысып қалуына жол бермейтін липопротеинді зат.' },
+      { term: 'Транскрипция', cat: 'Цитология & Генетика', def: 'Ядрода РНҚ-полимераза ферментінің көмегімен ДНҚ-ның бір тізбегінен ақпараттық РНҚ (а-РНҚ) молекуласының синтезделуі.' },
+      { term: 'Трансляция', cat: 'Цитология & Генетика', def: 'Цитоплазмадағы рибосомаларда а-РНҚ-дағы нуклеотидтер ретін нәруыздың аминқышқылдар тізбегіне аудару үдерісі.' },
+      { term: 'Транспирация', cat: 'Ботаника & Зоология', def: 'Өсімдік жапырағындағы лептесіктер арқылы судың бу күйінде булану үдерісі (өсімдікті қызып кетуден сақтайды және су ағысын тудырады).' },
+      { term: 'Тромбоциттер', cat: 'Анатомия & Физиология', def: 'Қанның ұюына (фибриногеннің ерімейтін фибрин жіпшелеріне айналуына) қатысатын ядросыз қан пластинкалары.' },
+      { term: 'Тургор', cat: 'Ботаника & Зоология', def: 'Жасуша ішіндегі осмостық сұйықтықтың жасуша қабырғасына түсіретін ішкі қысымы (өсімдік мүшелеріне серпімділік пен тік тұру қасиетін береді).' },
+
+      // У – Э
+      { term: 'Фагоцитоз', cat: 'Цитология & Генетика', def: 'Лейкоциттер мен амёбаның қатты бөлшектерді (бактерияларды) плазмалық мембрананың жалғанаяқтары арқылы қоршап жұтуы (И.И. Мечников).' },
+      { term: 'Фенотип', cat: 'Цитология & Генетика', def: 'Генотип пен қоршаған орта факторларының өзара әрекеттесуі нәтижесінде ағзада қалыптасатын барлық ішкі және сыртқы белгілер жиынтығы.' },
+      { term: 'Ферменттер (Энзимдер)', cat: 'Цитология & Генетика', def: 'Тірі жасушалардағы биохимиялық реакцияларды миллиондаған есе жылдамдататын, белсенді орталығы бар арнайы нәруыздық катализаторлар.' },
+      { term: 'Филогенез', cat: 'Эволюция & Экология', def: 'Тірі ағзалардың (түр, туыс, класс, тип) бүкіл эволюция барысындағы тарихи даму жолы.' },
+      { term: 'Флоэма (Тін)', cat: 'Ботаника & Зоология', def: 'Жапырақта фотосинтез нәтижесінде түзілген органикалық заттарды (глюкоза, сахароза) тамыр мен өсу мүшелеріне жеткізетін сүзгілі түтіктер.' },
+      { term: 'Фотосинтез', cat: 'Ботаника & Зоология', def: 'Хлоропласттарда күн энергиясы мен хлорофилл пигментінің қатысуымен бейорганикалық заттардан (CO₂ және H₂O) глюкоза түзіліп, оттегі (O₂) бөлінетін үдеріс.' },
+      { term: 'Хемосинтез', cat: 'Ботаника & Зоология', def: 'Бейорганикалық заттарды (аммиак, күкіртсутек, темір қосылыстары) тотықтыру кезінде бөлінетін химиялық энергия есебінен органикалық зат синтездеу (С.Н. Виноградский, 1887).' },
+      { term: 'Хлоропласт', cat: 'Цитология & Генетика', def: 'Өсімдік жасушасында фотосинтезді жүзеге асыратын, құрамында хлорофилл пигменті, тилакоид граналары мен стромасы бар қос мембраналы пластид.' },
+      { term: 'Хромосомалар', cat: 'Цитология & Генетика', def: 'Эукариот жасушаларының ядросында орналасатын, ДНҚ мен гистон нәруыздарынан тұратын, тұқым қуалау ақпаратын сақтайтын құрылымдар.' },
+      { term: 'Центриоль (Жасуша орталығы)', cat: 'Цитология & Генетика', def: 'Микротүтікшелерден тұратын, жасушаның бөлінуі кезінде бөліну ұршығын түзуге қатысатын мембранасыз органоид.' },
+      { term: 'Эволюция', cat: 'Эволюция & Экология', def: 'Тірі табиғаттың қарапайым формалардан күрделі формаларға қарай қайтымсыз, тарихи даму үдерісі.' },
+      { term: 'Эктодерма', cat: 'Ботаника & Зоология', def: 'Ұрықтың сыртқы ұрық жапырақшасы; одан жүйке жүйесі, сезім мүшелері, тері эпидермисі, тіс эмалі дамиды.' },
+      { term: 'Эндокриндік бездер', cat: 'Анатомия & Физиология', def: 'Шығару өзектері жоқ, өндірген гормондарын тікелей қан мен лимфаға бөлетін ішкі секреция бездері (гипофиз, қалқанша, бүйрекүсті бездері).' },
+      { term: 'Энтодерма', cat: 'Ботаника & Зоология', def: 'Ұрықтың ішкі ұрық жапырақшасы; одан асқорыту және тыныс алу жүйелерінің эпителийі, бауыр, ұйқыбез дамиды.' },
+      { term: 'Эпителий ұлпасы', cat: 'Анатомия & Физиология', def: 'Жасушалары бір-біріне өте тығыз орналасқан, жасушааралық заты аз, дененің сыртқы бетін, ішкі қуыстарды және бездерді түзетін ұлпа.' },
+      { term: 'Эритроциттер', cat: 'Анатомия & Физиология', def: 'Ересек адамда ядросы болмайтын, екі жағы ойыс диск пішінді, құрамында гемоглобин бар, оттегі мен көмірқышқыл газын тасымалдайтын қызыл қан жасушалары.' },
+      { term: 'Эукариоттар', cat: 'Цитология & Генетика', def: 'Қос мембранамен қоршалған нағыз ядросы және мембраналы органоидтары бар ағзалар (өсімдіктер, жануарлар, саңырауқұлақтар).' }
+    ];
+
+    function filterTermCategory(cat, btnEl) {
+      currentTermCat = cat;
+      document.querySelectorAll('.term-cat-btn').forEach(b => {
+        b.classList.remove('active', 'bg-inkDark', 'text-white');
+        b.classList.add('bg-sageBg', 'text-inkDark');
+      });
+      if (btnEl) {
+        btnEl.classList.add('active', 'bg-inkDark', 'text-white');
+        btnEl.classList.remove('bg-sageBg', 'text-inkDark');
+      }
+      renderBiologyTerms();
+    }
+
+    function filterTermLetter(letter) {
+      currentTermLetter = letter;
+      renderBiologyTerms();
+    }
+
+    function renderBiologyTerms() {
+      const q = (document.getElementById('termsSearchInput')?.value || '').trim().toLowerCase();
+      const letters = ['ALL', ...Array.from(new Set(biologyTermsDictionary.map(t => t.term[0].toUpperCase())))];
+
+      const alphaBar = document.getElementById('termsAlphabetBar');
+      if (alphaBar) {
+        alphaBar.innerHTML = letters.map(l => `
+          <button onclick="filterTermLetter('${l}')" class="px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all ${currentTermLetter === l ? 'bg-roseAccent text-white shadow-2xs' : 'bg-sageBg/70 hover:bg-sageSoft text-inkDark'}">
+            ${l === 'ALL' ? 'Барлық әріп' : l}
+          </button>
+        `).join('');
+      }
+
+      const filtered = biologyTermsDictionary.filter(item => {
+        const catOk = currentTermCat === 'all' || item.cat === currentTermCat;
+        const letterOk = currentTermLetter === 'ALL' || item.term[0].toUpperCase() === currentTermLetter;
+        const searchOk = !q || item.term.toLowerCase().includes(q) || item.def.toLowerCase().includes(q);
+        return catOk && letterOk && searchOk;
+      });
+
+      const badge = document.getElementById('termsTotalBadge');
+      if (badge) badge.textContent = `Көрсетілуде: ${filtered.length} / ${biologyTermsDictionary.length} термин`;
+
+      const grid = document.getElementById('biologyTermsGrid');
+      if (grid) {
+        grid.innerHTML = filtered.map((t, idx) => `
+          <div style="animation-delay:${idx * 15}ms" class="card-stagger organic-card shimmer-hover rounded-3xl p-5 flex flex-col justify-between space-y-2.5 border-t-4 ${t.cat.includes('Цитология') ? 'border-t-roseAccent' : t.cat.includes('Анатомия') ? 'border-t-sageMain' : 'border-t-teal-600'}">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg bg-sageSoft text-sageDark text-[10px] font-extrabold">${t.cat}</span>
+                <span class="w-6 h-6 rounded-full bg-blushPink text-deepRose text-xs font-extrabold flex items-center justify-center">${t.term[0]}</span>
+              </div>
+              <h4 class="text-base font-extrabold text-inkDark leading-snug">${t.term}</h4>
+              <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">${t.def}</p>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function loadTermsToFlashcards() {
+      flashcardsData = biologyTermsDictionary.map(t => ({
+        cat: t.cat,
+        front: `${t.term} дегеніміз не?`,
+        back: t.def
+      }));
+      currentCardIdx = 0;
+      learnedCardsSet.clear();
+      document.getElementById('deckSourceLabel').textContent = `Сөздік колодасы (${flashcardsData.length} термин)`;
+      renderFlashcard();
+      switchTab('cards');
+    }
+
+    renderBiologyTerms();
+
+    // ===========================================================
     // 13. BIOLOGY & CHEMISTRY FORMULAS + CALCULATORS
     // ===========================================================
     let currentFormulaSubject = 'biology';
@@ -5421,6 +6015,612 @@
       document.getElementById('customTrackUrlInput').value = '';
       playTrackByIndex(playlist.length - 1);
     }
+
+
+    // ===========================================================
+    // 2.3 ИНТЕРАКТИВТІ СИМУЛЯЦИЯЛАР (ФОТОСИНТЕЗ, КҮКІРТ ЖАНУЫ, Т.Б.)
+    // ===========================================================
+    let activeSimStudioId = 'photo_detailed';
+    let simStudioCat = 'all';
+    let simStudioStep = 1;
+    let simStudioSpeed = 1;
+    let simStudioPlaying = true;
+    let simStudioHints = true;
+    let simStudioMode = 'view';
+
+    const simStudioItems = [
+      {
+        id: 'photo_detailed',
+        cat: 'bio',
+        badge: 'Биология',
+        theme: 'light',
+        icon: '🌿',
+        title: 'Фотосинтез',
+        subtitle: 'Жарық пен судың квантынан глюкозаға дейінгі жолды қадағалаңыз.',
+        cardDesc: 'Хлоропласт жарықта: судың фотолизі, Жарық фазасында ETC және АТФ синтаза, Қараңғыда Кальвин циклі — және неге бәрі қараңғыда тоқтайды?',
+        steps: [
+          { n: 1, label: 'Тор', caption: 'Хлоропласт құрылымы: тилакоид мембранасы және строма' },
+          { n: 2, label: 'Жарық пен су', caption: 'хлорофилл қозғалады: 4 e⁻ жоғары деңгейде (2H₂O → O₂↑ + 4H⁺ + 4e⁻)' },
+          { n: 3, label: 'ETC тізбегі', caption: 'Электрондар тасымалдау тізбегі бойымен H⁺ иондарын қуысқа айдайды' },
+          { n: 4, label: 'NADP-H', caption: 'ФЖ I электрондары НАДФ⁺-ті НАДФ·Н-қа дейін тотықсыздандырады' },
+          { n: 5, label: 'АТФ синтазасы', caption: 'Протон градиенті АТФ-синтаза роторын айналдырып АТФ түзеді' },
+          { n: 6, label: 'Кальвин циклі', caption: 'Стромада RuBisCO ферменті CO₂-ні байланыстырып глюкоза түзеді' },
+          { n: 7, label: 'Қорытынды', caption: '6CO₂ + 6H₂O + жарық → C₆H₁₂O₆ + 6O₂↑' }
+        ],
+        quiz: {
+          q: 'Тилакоид мембранасында су фотолизі (2H₂O → 4H⁺ + 4e⁻ + O₂↑) қай фотожүйе маңында жүреді?',
+          opts: ['Фотожүйе II (ФС II)', 'Тек АТФ-синтаза ішінде', 'Кальвин циклінде стромада'],
+          ans: 0
+        },
+        renderSvg: (step, hints, speed) => {
+          const dur = speed === 2 ? '1.1s' : '2.2s';
+          const lipidHeads = Array.from({ length: 58 }, (_, i) => {
+            const x = 14 + i * 15;
+            if ((x > 250 && x < 345) || (x > 395 && x < 430) || (x > 465 && x < 550) || (x > 570 && x < 625) || (x > 695 && x < 765)) return '';
+            return `
+              <circle cx="${x}" cy="222" r="4.5" fill="#86EFAC" stroke="#15803D" stroke-width="1"/>
+              <line x1="${x-1.5}" y1="226" x2="${x-1.5}" y2="233" stroke="#16A34A" stroke-width="1"/>
+              <line x1="${x+1.5}" y1="226" x2="${x+1.5}" y2="233" stroke="#16A34A" stroke-width="1"/>
+              <circle cx="${x}" cy="240" r="4.5" fill="#86EFAC" stroke="#15803D" stroke-width="1"/>
+              <line x1="${x-1.5}" y1="236" x2="${x-1.5}" y2="230" stroke="#16A34A" stroke-width="1"/>
+              <line x1="${x+1.5}" y1="236" x2="${x+1.5}" y2="230" stroke="#16A34A" stroke-width="1"/>
+            `;
+          }).join('');
+
+          const bottomLipids = Array.from({ length: 58 }, (_, i) => {
+            const x = 14 + i * 15;
+            return `
+              <circle cx="${x}" cy="356" r="4.5" fill="#86EFAC" stroke="#15803D" stroke-width="1"/>
+              <circle cx="${x}" cy="370" r="4.5" fill="#86EFAC" stroke="#15803D" stroke-width="1"/>
+            `;
+          }).join('');
+
+          return `
+            <svg viewBox="0 0 880 395" class="w-full h-full select-none">
+              <defs>
+                <linearGradient id="stromaBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#DCFCE7"/>
+                  <stop offset="100%" stop-color="#ECFCCB"/>
+                </linearGradient>
+                <linearGradient id="lumenBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FEF9C3"/>
+                  <stop offset="100%" stop-color="#FEF08A"/>
+                </linearGradient>
+                <radialGradient id="psGrad" cx="45%" cy="40%" r="60%">
+                  <stop offset="0%" stop-color="#BBF7D0"/>
+                  <stop offset="100%" stop-color="#4ADE80"/>
+                </radialGradient>
+                <linearGradient id="atpGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FDE047"/>
+                  <stop offset="100%" stop-color="#EAB308"/>
+                </linearGradient>
+              </defs>
+
+              <rect x="0" y="0" width="880" height="232" fill="url(#stromaBg)"/>
+              <rect x="0" y="232" width="880" height="130" fill="url(#lumenBg)"/>
+              <rect x="0" y="362" width="880" height="33" fill="#DCFCE7"/>
+
+              ${lipidHeads}
+              ${bottomLipids}
+
+              <!-- Photosystem II (FS II) -->
+              <g transform="translate(298, 232)">
+                <path d="M-42,-15 C-55,-38 -25,-55 0,-42 C25,-55 55,-38 42,-15 C58,5 48,42 20,38 C0,50 -20,50 -20,38 C-48,42 -58,5 -42,-15 Z" fill="url(#psGrad)" stroke="#15803D" stroke-width="2"/>
+                <circle cx="0" cy="-4" r="22" fill="#22C55E" stroke="#14532D" stroke-width="1.5"/>
+                <circle cx="-8" cy="-10" r="4" fill="#DCFCE7"/><circle cx="8" cy="-10" r="4" fill="#DCFCE7"/>
+                <circle cx="0" cy="4" r="4" fill="#DCFCE7"/><circle cx="-10" cy="6" r="4" fill="#DCFCE7"/><circle cx="10" cy="6" r="4" fill="#DCFCE7"/>
+              </g>
+
+              <!-- Excited 4 e- above FS II -->
+              <g style="animation: floatUpBubble ${dur} ease-in-out infinite;">
+                ${[272, 290, 308, 326].map(ex => `
+                  <circle cx="${ex}" cy="176" r="9" fill="#FCA5A5" opacity="0.45"/>
+                  <circle cx="${ex}" cy="176" r="5" fill="#EF4444"/>
+                  <text x="${ex}" y="178.5" text-anchor="middle" font-size="6.5" font-weight="bold" fill="#FFF">e⁻</text>
+                `).join('')}
+              </g>
+
+              <!-- Plastoquinone & Cytochrome b6f Complex -->
+              <circle cx="362" cy="232" r="9" fill="#7DD3FC" stroke="#0284C7" stroke-width="1.5" style="animation: driftHorizontal ${dur} ease-in-out infinite;"/>
+              <g transform="translate(412, 232)">
+                <rect x="-16" y="-42" width="14" height="84" rx="7" fill="#93C5FD" stroke="#1D4ED8" stroke-width="1.5"/>
+                <rect x="2" y="-42" width="14" height="84" rx="7" fill="#60A5FA" stroke="#1D4ED8" stroke-width="1.5"/>
+              </g>
+              <circle cx="448" cy="272" r="8" fill="#67E8F9" stroke="#0891B2" stroke-width="1.5"/>
+
+              <!-- Photosystem I (FS I) -->
+              <g transform="translate(508, 232)">
+                <path d="M-40,-14 C-50,-35 -22,-50 0,-38 C22,-50 50,-35 40,-14 C54,4 44,38 18,34 C0,45 -18,45 -18,34 C-44,38 -54,4 -40,-14 Z" fill="url(#psGrad)" stroke="#15803D" stroke-width="2"/>
+                <circle cx="0" cy="-3" r="20" fill="#16A34A" stroke="#14532D" stroke-width="1.5"/>
+                ${[-14,-5,5,14].map(dx => `<circle cx="${dx}" cy="-28" r="5.5" fill="#F87171" stroke="#FFF" stroke-width="1"/>`).join('')}
+              </g>
+
+              <!-- Ferredoxin / NADP+ Reductase -->
+              <g transform="translate(596, 198)">
+                <ellipse cx="-14" cy="0" rx="18" ry="14" fill="#DDD6FE" stroke="#6D28D9" stroke-width="1.5"/>
+                <ellipse cx="8" cy="-4" rx="20" ry="15" fill="#C4B5FD" stroke="#6D28D9" stroke-width="1.5"/>
+                <ellipse cx="16" cy="8" rx="16" ry="12" fill="#A78BFA" stroke="#6D28D9" stroke-width="1.5"/>
+              </g>
+
+              <!-- ATP Synthase Turbine -->
+              <g transform="translate(730, 215)">
+                <rect x="-20" y="5" width="40" height="36" rx="5" fill="#6EE7B7" stroke="#047857" stroke-width="1.8"/>
+                <line x1="-10" y1="5" x2="-10" y2="41" stroke="#047857" stroke-width="1.2"/>
+                <line x1="0" y1="5" x2="0" y2="41" stroke="#047857" stroke-width="1.2"/>
+                <line x1="10" y1="5" x2="10" y2="41" stroke="#047857" stroke-width="1.2"/>
+                <path d="M-8,5 L-5,-16 L5,-16 L8,5 Z" fill="#34D399" stroke="#047857" stroke-width="1.5"/>
+                <g style="animation: heartBeat ${dur} ease-in-out infinite;">
+                  <ellipse cx="-24" cy="-52" rx="16" ry="38" fill="url(#atpGold)" stroke="#B45309" stroke-width="1.8"/>
+                  <ellipse cx="0" cy="-54" rx="17" ry="42" fill="url(#atpGold)" stroke="#B45309" stroke-width="1.8"/>
+                  <ellipse cx="24" cy="-52" rx="16" ry="38" fill="url(#atpGold)" stroke="#B45309" stroke-width="1.8"/>
+                  <rect x="-3" y="-98" width="6" height="82" rx="3" fill="#6EE7B7" stroke="#047857" stroke-width="1.2"/>
+                </g>
+                <path d="M22,-92 C48,-82 52,-22 36,15 L36,40 L24,40 L24,10 C38,-22 34,-74 20,-84 Z" fill="#FACC15" stroke="#B45309" stroke-width="1.5"/>
+              </g>
+
+              <!-- Floating H+ Protons -->
+              ${[
+                [355,95],[392,82],[424,94],[475,98],[384,118],[410,136],[448,128],[472,146],[500,126],[530,144],[560,118],[590,144],[832,110],[818,168]
+              ].map(([hx, hy], idx) => `
+                <g transform="translate(${hx}, ${hy})" style="animation: floatUpBubble ${dur} ease-in-out infinite ${idx * 0.12}s;">
+                  <circle cx="0" cy="0" r="8.5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.3"/>
+                  <text x="0" y="3" text-anchor="middle" font-size="8" font-weight="extrabold" fill="#1E40AF">H⁺</text>
+                </g>
+              `).join('')}
+
+              ${hints ? `
+                <rect x="18" y="14" width="182" height="24" rx="12" fill="#FFF" stroke="#CBD5E1"/>
+                <text x="109" y="30" text-anchor="middle" font-size="11" font-weight="extrabold" fill="#1E293B">Қайда: тилакоидты мембрана</text>
+
+                <rect x="32" y="46" width="62" height="20" rx="10" fill="#FFF" stroke="#CBD5E1"/>
+                <text x="63" y="59" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">строма</text>
+
+                <text x="235" y="178" text-anchor="middle" font-size="11" font-weight="extrabold" fill="#1E293B">хлорофилл</text>
+                <line x1="258" y1="182" x2="292" y2="222" stroke="#334155" stroke-width="1.2"/>
+
+                <text x="366" y="304" text-anchor="middle" font-size="11" font-weight="extrabold" fill="#1E293B">FS II</text>
+                <line x1="352" y1="296" x2="328" y2="266" stroke="#334155" stroke-width="1.2"/>
+
+                <rect x="16" y="318" width="118" height="22" rx="11" fill="#FFF" stroke="#CBD5E1"/>
+                <text x="75" y="333" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#334155">тилакоидты қуыс</text>
+              ` : ''}
+
+              <rect x="275" y="366" width="330" height="24" rx="12" fill="#FFF" stroke="#F87171" stroke-width="1.5"/>
+              <text x="440" y="382" text-anchor="middle" font-size="10.5" font-weight="extrabold" fill="#DC2626">
+                ${simStudioItems[0].steps[step - 1]?.caption || 'хлорофилл қозғалады: 4 e⁻ жоғары деңгейде'}
+              </text>
+            </svg>
+          `;
+        }
+      },
+      {
+        id: 'sulfur_burning',
+        cat: 'chem',
+        badge: 'Химия',
+        theme: 'dark',
+        icon: '🔥',
+        title: 'Ауада және оттегіде күкірттің жануы',
+        subtitle: 'Сутегі асқын тотығынан оттегін түзіңіз және күкіртті тұтандырыңыз: ауада — төмен жалын, оттегіде — жарқын.',
+        cardDesc: 'Сутегі асқын тотығынан оттегін түзіңіз және күкіртті тұтандырыңыз: ауада — төмен жалын, оттегіде — жарқын. Молекулаларда көрінеді «Люпе».',
+        steps: [
+          { n: 1, label: 'Оттегі', caption: 'Сутегі асқын тотығының ыдырауы' },
+          { n: 2, label: 'Ауада', caption: 'Күкірт ауада көгілдір әлсіз жалынмен жанады' },
+          { n: 3, label: 'Оттегіде', caption: 'Таза O₂ ішінде күкірт ашық көк-күлгін жалынмен жарқырап жанады' },
+          { n: 4, label: 'Теңдеулер', caption: '2H₂O₂ → 2H₂O + O₂↑   |   S + O₂ → SO₂↑' },
+          { n: 5, label: 'Қорытынды', caption: 'Оттегі концентрациясы артқан сайын жану жылдамдығы күрт өседі' }
+        ],
+        quiz: {
+          q: 'Сутегі пероксидінің (H₂O₂) ыдырауын жылдамдататын қара ұнтақ катализатор қайсы?',
+          opts: ['Марганец (IV) оксиді — MnO₂', 'Күкірт ұнтағы — S', 'Натрий гидроксиді — NaOH'],
+          ans: 0
+        },
+        renderSvg: (step, hints, speed) => {
+          const dur = speed === 2 ? '1s' : '2s';
+          const isOxygen = step >= 3;
+          return `
+            <svg viewBox="0 0 880 395" class="w-full h-full select-none">
+              <defs>
+                <pattern id="labGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+                  <path d="M 44 0 L 0 0 0 44" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                </pattern>
+                <radialGradient id="loupeGlass" cx="45%" cy="40%" r="55%">
+                  <stop offset="0%" stop-color="#1E293B"/>
+                  <stop offset="100%" stop-color="#0F172A"/>
+                </radialGradient>
+              </defs>
+
+              <rect x="0" y="0" width="880" height="395" fill="#232625"/>
+              <rect x="0" y="0" width="880" height="395" fill="url(#labGrid)"/>
+
+              <text x="440" y="34" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#F8FAFC">
+                ${simStudioItems[1].steps[step - 1]?.caption || 'Сутегі асқын тотығының ыдырауы'}
+              </text>
+
+              <!-- 1. Sulfur Jar (S) -->
+              <g transform="translate(20, 255)">
+                <rect x="0" y="15" width="76" height="105" rx="8" fill="rgba(255,255,255,0.12)" stroke="#94A3B8" stroke-width="1.5"/>
+                <rect x="3" y="42" width="70" height="75" rx="4" fill="#EAB308"/>
+                <rect x="14" y="55" width="48" height="24" rx="4" fill="#F8FAFC"/>
+                <text x="38" y="71" text-anchor="middle" font-size="13" font-weight="extrabold" fill="#0F172A">S</text>
+                <line x1="36" y1="65" x2="96" y2="-195" stroke="#CBD5E1" stroke-width="3"/>
+                <ellipse cx="66" cy="-65" rx="22" ry="7" transform="rotate(15 66 -65)" fill="#94A3B8"/>
+              </g>
+
+              <!-- 2. Spirit Lamp -->
+              <g transform="translate(122, 275)">
+                <path d="M18,22 L62,22 L76,42 L76,92 Q76,100 66,100 L14,100 Q4,100 4,92 L4,42 Z" fill="rgba(255,255,255,0.16)" stroke="#94A3B8" stroke-width="1.5"/>
+                <rect x="22" y="2" width="36" height="20" rx="5" fill="#64748B"/>
+                <line x1="40" y1="22" x2="40" y2="95" stroke="#E2E8F0" stroke-width="2.5"/>
+              </g>
+
+              <!-- 3. Round-Bottom Flask -->
+              <g transform="translate(295, 115)">
+                <ellipse cx="0" cy="242" rx="46" ry="12" fill="#B45309" stroke="#78350F" stroke-width="2"/>
+                <path d="M-20,0 L20,0 L20,76 A82,82 0 1,1 -20,76 Z" fill="rgba(203,213,225,0.14)" stroke="#94A3B8" stroke-width="2"/>
+                <rect x="-24" y="-6" width="48" height="8" rx="4" fill="#94A3B8"/>
+                <path d="M-66,200 A80,80 0 0,0 66,200 Z" fill="rgba(125,211,252,0.32)"/>
+                <ellipse cx="0" cy="224" rx="22" ry="6" fill="#1E293B"/>
+                ${[-24,-10,4,18,-15,12].map((bx, i) => `
+                  <circle cx="${bx}" cy="${212 - (i % 3) * 8}" r="4" fill="none" stroke="#E0F2FE" stroke-width="1.3" style="animation: chemFizzRise ${dur} ease-out infinite ${i * 0.18}s;"/>
+                `).join('')}
+
+                ${isOxygen ? `
+                  <g class="chem-flame" style="transform-origin: 0px 150px;">
+                    <ellipse cx="0" cy="145" rx="22" ry="34" fill="#38BDF8" opacity="0.55"/>
+                    <ellipse cx="0" cy="148" rx="12" ry="20" fill="#E0F2FE"/>
+                  </g>
+                ` : ''}
+
+                ${hints ? `
+                  <text x="-82" y="182" text-anchor="end" font-size="11" font-weight="extrabold" fill="#F87171">көпіршіктер O₂</text>
+                  <line x1="-76" y1="179" x2="-18" y2="210" stroke="#F87171" stroke-width="1.3"/>
+                ` : ''}
+              </g>
+
+              <!-- 4. Beaker with H2O2 -->
+              <g transform="translate(418, 255)">
+                <path d="M0,0 L76,0 L72,115 Q72,120 65,120 L11,120 Q4,120 4,115 Z" fill="rgba(255,255,255,0.12)" stroke="#94A3B8" stroke-width="1.5"/>
+                <rect x="6" y="45" width="64" height="72" rx="4" fill="rgba(125,211,252,0.35)"/>
+                <line x1="48" y1="30" x2="62" y2="30" stroke="#94A3B8" stroke-width="1.2"/>
+                <line x1="48" y1="52" x2="62" y2="52" stroke="#94A3B8" stroke-width="1.2"/>
+                <line x1="48" y1="74" x2="62" y2="74" stroke="#94A3B8" stroke-width="1.2"/>
+              </g>
+
+              <!-- 5. MnO2 Catalyst Jar -->
+              <g transform="translate(525, 255)">
+                <rect x="0" y="15" width="84" height="105" rx="8" fill="rgba(255,255,255,0.12)" stroke="#94A3B8" stroke-width="1.5"/>
+                <rect x="3" y="72" width="78" height="45" rx="4" fill="#18181B"/>
+                <rect x="14" y="34" width="56" height="24" rx="4" fill="#F8FAFC"/>
+                <text x="42" y="50" text-anchor="middle" font-size="12" font-weight="extrabold" fill="#0F172A">MnO₂</text>
+                <line x1="42" y1="75" x2="112" y2="-110" stroke="#CBD5E1" stroke-width="3"/>
+              </g>
+
+              <!-- LOUPE CONE & MOLECULAR VIEW ("Люпе") -->
+              <polygon points="295,335 725,112 765,332" fill="rgba(255,255,255,0.14)"/>
+              <g transform="translate(745, 222)">
+                <circle cx="0" cy="0" r="112" fill="url(#loupeGlass)" stroke="#94A3B8" stroke-width="4"/>
+                <clipPath id="loupeClip"><circle cx="0" cy="0" r="108"/></clipPath>
+                <g clip-path="url(#loupeClip)">
+                  <rect x="-112" y="68" width="224" height="46" fill="#4C1D95"/>
+                  ${[-84, -42, 0, 42, 84].map(mx => `
+                    <circle cx="${mx}" cy="76" r="13" fill="#6D28D9" stroke="#C4B5FD" stroke-width="1.2"/>
+                    <text x="${mx}" y="80" text-anchor="middle" font-size="10" font-weight="extrabold" fill="#FFF">Mn</text>
+                    <circle cx="${mx - 15}" cy="64" r="6.5" fill="#EF4444"/><text x="${mx - 15}" y="67" text-anchor="middle" font-size="7" font-weight="bold" fill="#FFF">O</text>
+                    <circle cx="${mx + 15}" cy="64" r="6.5" fill="#EF4444"/><text x="${mx + 15}" y="67" text-anchor="middle" font-size="7" font-weight="bold" fill="#FFF">O</text>
+                  `).join('')}
+
+                  <circle cx="-46" cy="-36" r="28" fill="rgba(125,211,252,0.18)" stroke="#7DD3FC" stroke-width="1.5"/>
+                  <g style="animation: driftVertical ${dur} ease-in-out infinite;">
+                    <circle cx="-54" cy="-42" r="7" fill="#EF4444"/><text x="-54" y="-39.5" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#FFF">O</text>
+                    <circle cx="-41" cy="-42" r="7" fill="#EF4444"/><text x="-41" y="-39.5" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#FFF">O</text>
+                    <circle cx="-38" cy="-14" r="7" fill="#EF4444"/><text x="-38" y="-11.5" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#FFF">O</text>
+                    <circle cx="-25" cy="-14" r="7" fill="#EF4444"/><text x="-25" y="-11.5" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#FFF">O</text>
+                  </g>
+
+                  ${[[25,-52],[54,-28],[12,18],[-26,38],[56,28]].map(([wx, wy], i) => `
+                    <g transform="translate(${wx}, ${wy})" style="animation: driftHorizontal ${dur} ease-in-out infinite ${i * 0.2}s;">
+                      <circle cx="0" cy="0" r="6.5" fill="#EF4444"/><text x="0" y="2.5" text-anchor="middle" font-size="7" font-weight="bold" fill="#FFF">O</text>
+                      <circle cx="-8" cy="-5" r="4.5" fill="#94A3B8"/><text x="-8" y="-2.5" text-anchor="middle" font-size="6" font-weight="bold" fill="#FFF">H</text>
+                      <circle cx="8" cy="-5" r="4.5" fill="#94A3B8"/><text x="8" y="-2.5" text-anchor="middle" font-size="6" font-weight="bold" fill="#FFF">H</text>
+                    </g>
+                  `).join('')}
+                </g>
+              </g>
+
+              <rect x="655" y="346" width="180" height="32" rx="14" fill="rgba(255,255,255,0.12)" stroke="#64748B"/>
+              <text x="745" y="366" text-anchor="middle" font-size="12.5" font-weight="extrabold" fill="#F8FAFC">
+                ${step >= 2 ? 'S + O₂ → SO₂↑' : '2H₂O₂ → 2H₂O + O₂↑'}
+              </text>
+            </svg>
+          `;
+        }
+      },
+      {
+        id: 'centrifuge_sim', cat: 'bio', badge: 'Биология', theme: 'light', icon: '🧫',
+        title: 'Центрифугалау',
+        subtitle: 'Жасуша органоидтарын массасы мен тығыздығына қарай бөлу.',
+        cardDesc: 'Центрифуга жасуша органоидтарын бөледі: органоид неғұрлым ірі әрі ауыр болса, соғұрлым төмен жылдамдықта тұнбаға түседі.',
+        steps: [
+          { n: 1, label: 'Гомогенат', caption: 'Жасуша мембранасын бұзып, органоидтар қоспасын алу' },
+          { n: 2, label: '1000g (Ядро)', caption: 'Ең ірі органоид — ядро ең бірінші тұнбаға түседі' },
+          { n: 3, label: '15000g (Митохондрия)', caption: 'Орташа жылдамдықта митохондрия мен пластидтер бөлінеді' },
+          { n: 4, label: '100000g (Рибосома)', caption: 'Ең ұсақ мембранасыз органоид — рибосома соңында шөгеді' }
+        ],
+        quiz: { q: 'Дифференциалды центрифугалауда ең бірінші қай органоид тұнбаға түседі?', opts: ['Ядро', 'Рибосома', 'Лизосома'], ans: 0 },
+        renderSvg: (step, hints, speed) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#F0FDF4"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#14532D">${simStudioItems[2].steps[step-1].caption}</text>
+            <g transform="translate(440, 210)">
+              <rect x="-35" y="-20" width="70" height="120" rx="14" fill="#CBD5E1" stroke="#475569" stroke-width="2"/>
+              <rect x="-20" y="15" width="40" height="22" rx="6" fill="#0F172A"/>
+              <text x="0" y="30" text-anchor="middle" font-size="11" font-weight="bold" fill="#4ADE80">${step * 2500} rpm</text>
+              <g style="animation: driftHorizontal ${speed===2?'0.4s':'0.9s'} ease-in-out infinite;">
+                <rect x="-150" y="-42" width="115" height="24" rx="12" transform="rotate(-14 -90 -30)" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
+                <rect x="35" y="-42" width="115" height="24" rx="12" transform="rotate(14 90 -30)" fill="#FECDD3" stroke="#E11D48" stroke-width="2"/>
+              </g>
+            </g>
+          </svg>`
+      },
+      {
+        id: 'chromato_sim', cat: 'bio', badge: 'Биология', theme: 'light', icon: '🧪',
+        title: 'Хроматография',
+        subtitle: 'Жапырақ пигменттерін ерігіштігіне қарай түрлі түсті жолақтарға бөлу.',
+        cardDesc: 'Еріткіш жапырақ пигменттерін қағаз бойымен және баған арқылы әртүрлі жылдамдықпен тасымалдайды — қоспа түрлі түсті жолақтарға бөлінеді.',
+        steps: [
+          { n: 1, label: 'Сығынды', caption: 'Хроматография қағазына жасыл жапырақ пигментін тамызу' },
+          { n: 2, label: 'Еріткіш', caption: 'Еріткіш капилляр күшімен жоғары көтеріледі' },
+          { n: 3, label: 'Бөліну', caption: 'Каротин (қызғылт сары), ксантофилл (сары), хлорофилл a және b бөлінеді' }
+        ],
+        quiz: { q: 'Хроматография қағазында ең жоғары көтерілетін пигмент қайсы?', opts: ['Каротин (қызғылт сары)', 'Хлорофилл b', 'Су молекуласы'], ans: 0 },
+        renderSvg: (step) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#F0FDF4"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#14532D">${simStudioItems[3].steps[step-1].caption}</text>
+            <rect x="370" y="130" width="140" height="210" rx="12" fill="rgba(186,230,253,0.45)" stroke="#0284C7" stroke-width="2.5"/>
+            <rect x="424" y="75" width="32" height="245" rx="4" fill="#FFF" stroke="#94A3B8" stroke-width="1.5"/>
+            ${step >= 2 ? `<rect x="427" y="135" width="26" height="8" rx="3" fill="#F97316"/>` : ''}
+            ${step >= 2 ? `<rect x="427" y="165" width="26" height="8" rx="3" fill="#FACC15"/>` : ''}
+            ${step >= 3 ? `<rect x="427" y="198" width="26" height="10" rx="3" fill="#16A34A"/>` : ''}
+            ${step >= 3 ? `<rect x="427" y="226" width="26" height="10" rx="3" fill="#65A30D"/>` : ''}
+          </svg>`
+      },
+      {
+        id: 'electro_sim', cat: 'bio', badge: 'Биология', theme: 'light', icon: '🧬',
+        title: 'Электрофорез',
+        subtitle: 'ДНҚ фрагменттерін электр өрісінде ұзындығы бойынша сұрыптау.',
+        cardDesc: 'Ток ДНҚ фрагменттерін гель арқылы жылжытады: қысқалары алысырақ кетеді. Ана, бала және екі ер адамның ДНҚ жолақтары бойынша әкесін анықтаңыз.',
+        steps: [
+          { n: 1, label: 'Үлгілер', caption: 'Теріс зарядталған ДНҚ үлгілерін гель ұяшықтарына құю' },
+          { n: 2, label: 'Ток қосу', caption: 'ДНҚ фрагменттері (–) катодтан (+) анодқа қарай қозғалады' },
+          { n: 3, label: 'Салыстыру', caption: 'Баланың барлық жолақтары анасы мен биологиялық әкесіне сәйкес келеді' }
+        ],
+        quiz: { q: 'Гель-электрофорезде қай ДНҚ фрагменттері анодқа (+) қарай жылдам әрі алыс жылжиды?', opts: ['Ең қысқа (жеңіл) фрагменттер', 'Ең ұзын фрагменттер', 'Бейтарап нәруыздар'], ans: 0 },
+        renderSvg: (step) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#EFF6FF"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#1E3A8A">${simStudioItems[4].steps[step-1].caption}</text>
+            <rect x="330" y="75" width="220" height="270" rx="14" fill="#1E40AF" stroke="#1E3A8A" stroke-width="3"/>
+            ${[0,1,2,3].map(col => `
+              <rect x="${355 + col*46}" y="95" width="28" height="10" rx="2" fill="#93C5FD"/>
+              ${step >= 2 ? `<rect x="${355 + col*46}" y="${145 + col*14}" width="28" height="6" rx="2" fill="#BAE6FD"/>` : ''}
+              ${step >= 3 ? `<rect x="${355 + col*46}" y="${225 - col*10}" width="28" height="6" rx="2" fill="#38BDF8"/>` : ''}
+            `).join('')}
+          </svg>`
+      },
+      {
+        id: 'neutral_sim', cat: 'chem', badge: 'Химия', theme: 'light', icon: '🧪',
+        title: 'Сілтіні қышқылмен бейтараптандыру',
+        subtitle: 'NaOH + H₂SO₄ реакциясы және фенолфталеин индикаторының түссізденуі.',
+        cardDesc: 'Ерітіңіз NaOH, фенолфталеин мен күкірт қышқылын қосыңыз — қызыл-қызыл түс жоғалады. Ішінде иондар көрінеді «Люпе».',
+        steps: [
+          { n: 1, label: 'Сілті + Индикатор', caption: 'NaOH ерітіндісіне фенолфталеин тамызғанда таңқурай түс пайда болады' },
+          { n: 2, label: 'Қышқыл қосу', caption: 'H₂SO₄ құйғанда H⁺ + OH⁻ → H₂O бейтараптану жүріп, ерітінді түссізденеді' }
+        ],
+        quiz: { q: 'Бейтараптану реакциясының қысқартылған иондық теңдеуі қандай?', opts: ['H⁺ + OH⁻ → H₂O', 'Na⁺ + SO₄²⁻ → Na₂SO₄', '2H₂ + O₂ → 2H₂O'], ans: 0 },
+        renderSvg: (step) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#FDF2F8"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#831843">${simStudioItems[5].steps[step-1].caption}</text>
+            <rect x="405" y="100" width="70" height="230" rx="35" fill="rgba(255,255,255,0.8)" stroke="#64748B" stroke-width="2.5"/>
+            <rect x="409" y="165" width="62" height="160" rx="30" fill="${step === 1 ? '#F43F5E' : '#E2E8F0'}" style="transition: fill 0.7s;"/>
+            <text x="440" y="360" text-anchor="middle" font-size="13" font-weight="extrabold" fill="#0F172A">H⁺ + OH⁻ → H₂O</text>
+          </svg>`
+      },
+      {
+        id: 'iron_cu_sim', cat: 'chem', badge: 'Химия', theme: 'light', icon: '🔩',
+        title: 'Темір мысты ығыстырады',
+        subtitle: 'Fe + CuSO₄ → FeSO₄ + Cu орынбасу реакциясы.',
+        cardDesc: 'Темір тырнақты мыс сульфатының ерітіндісіне батырыңыз — ол мыспен жабылады, және ерітінді жасыл түске боялады. В «Люпе» темір мыс иондарына электрон береді.',
+        steps: [
+          { n: 1, label: 'Батыру', caption: 'Темір шегені көгілдір CuSO₄ ерітіндісіне салу' },
+          { n: 2, label: 'Мыс қонуы', caption: 'Шеге беті қызыл-қоңыр мыспен (Cu) қапталып, ерітінді ақшыл жасыл (FeSO₄) түске ауысады' }
+        ],
+        quiz: { q: 'Неліктен темір мыс сульфатынан мысты ығыстырып шығарады?', opts: ['Металдардың белсенділік қатарында Fe мыстан сол жақта тұр', 'Мыс темірден белсендірек', 'Темір қышқылдық оксид түзеді'], ans: 0 },
+        renderSvg: (step) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#F0FDF4"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#14532D">${simStudioItems[6].steps[step-1].caption}</text>
+            <rect x="405" y="100" width="70" height="230" rx="35" fill="rgba(255,255,255,0.8)" stroke="#64748B" stroke-width="2.5"/>
+            <rect x="409" y="165" width="62" height="160" rx="30" fill="${step === 1 ? '#38BDF8' : '#86EFAC'}" style="transition: fill 0.7s;"/>
+            <rect x="435" y="120" width="10" height="185" rx="4" fill="${step === 1 ? '#64748B' : '#B45309'}" style="transition: fill 0.7s;"/>
+            <text x="440" y="360" text-anchor="middle" font-size="13" font-weight="extrabold" fill="#0F172A">Fe + Cu²⁺ → Fe²⁺ + Cu</text>
+          </svg>`
+      },
+      {
+        id: 'sodium_water_sim', cat: 'chem', badge: 'Химия', theme: 'light', icon: '🫧',
+        title: 'Натрийдің сумен әрекеттесуі',
+        subtitle: '2Na + 2H₂O → 2NaOH + H₂↑ экзотермиялық реакциясы.',
+        cardDesc: 'Натрий фенолфталеин қосылған суда ағады: сутегі бөлінеді, жалын шығады, таңқурай із қалады. Электрондар — в «Люпе», соңында — реакция теңдеуі және түрі.',
+        steps: [
+          { n: 1, label: 'Түйір салу', caption: 'Натрий түйірін фенолфталеин қосылған су бетіне салу' },
+          { n: 2, label: 'Реакция', caption: 'Na шар тәрізді балқып, H₂↑ бөлінеді және таңқурай сілті ізін қалдырады' }
+        ],
+        quiz: { q: 'Натрий сумен әрекеттескенде қандай газ бөлінеді?', opts: ['Сутегі (H₂)', 'Оттегі (O₂)', 'Көмірқышқыл газы (CO₂)'], ans: 0 },
+        renderSvg: (step) => `
+          <svg viewBox="0 0 880 395" class="w-full h-full">
+            <rect width="880" height="395" fill="#FDF2F8"/>
+            <text x="440" y="36" text-anchor="middle" font-size="14" font-weight="extrabold" fill="#831843">${simStudioItems[7].steps[step-1].caption}</text>
+            <ellipse cx="440" cy="235" rx="165" ry="42" fill="#E0F2FE" stroke="#64748B" stroke-width="2.5"/>
+            ${step === 2 ? `<path d="M330,235 Q410,210 470,240 T540,225" fill="none" stroke="#EC4899" stroke-width="14" stroke-linecap="round" opacity="0.75"/>` : ''}
+            <circle cx="${step === 2 ? 520 : 410}" cy="226" r="10" fill="#CBD5E1" stroke="#334155" stroke-width="2"/>
+            <text x="440" y="340" text-anchor="middle" font-size="13" font-weight="extrabold" fill="#0F172A">2Na + 2H₂O → 2NaOH + H₂↑</text>
+          </svg>`
+      }
+    ];
+
+    function filterSimStudio(cat, btn) {
+      simStudioCat = cat;
+      document.querySelectorAll('.sim-studio-cat').forEach(b => {
+        b.classList.remove('active', 'bg-inkDark', 'text-white');
+        b.classList.add('bg-white', 'text-inkDark');
+      });
+      if (btn) {
+        btn.classList.add('active', 'bg-inkDark', 'text-white');
+        btn.classList.remove('bg-white', 'text-inkDark');
+      }
+      renderSimStudioCards();
+    }
+
+    function selectSimStudio(id, scroll = false) {
+      activeSimStudioId = id;
+      simStudioStep = 1;
+      renderSimStudioStage();
+      renderSimStudioCards();
+      if (scroll) {
+        document.getElementById('simStudioStage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    function setSimStudioStep(n) {
+      simStudioStep = n;
+      renderSimStudioStage();
+    }
+
+    function toggleSimStudioPlay() {
+      simStudioPlaying = !simStudioPlaying;
+      const vp = document.getElementById('simStudioViewport');
+      const icon = document.getElementById('simPlayPauseIcon');
+      if (simStudioPlaying) {
+        vp.classList.remove('lab-paused');
+        icon.className = 'fa-solid fa-pause';
+      } else {
+        vp.classList.add('lab-paused');
+        icon.className = 'fa-solid fa-play';
+      }
+    }
+
+    function setSimStudioSpeed(spd) {
+      simStudioSpeed = spd;
+      document.getElementById('simSpeed1Btn').className = spd === 1 ? 'px-3 py-2 bg-emerald-600 text-white' : 'px-3 py-2 opacity-75 hover:opacity-100';
+      document.getElementById('simSpeed2Btn').className = spd === 2 ? 'px-3 py-2 bg-emerald-600 text-white' : 'px-3 py-2 opacity-75 hover:opacity-100';
+      renderSimStudioStage();
+    }
+
+    function resetSimStudio() {
+      simStudioStep = 1;
+      simStudioPlaying = true;
+      renderSimStudioStage();
+    }
+
+    function toggleSimStudioHints() {
+      simStudioHints = !simStudioHints;
+      const sw = document.getElementById('simHintSwitch');
+      const kn = document.getElementById('simHintKnob');
+      sw.className = `w-8 h-4 rounded-full relative inline-flex items-center transition-colors ${simStudioHints ? 'bg-emerald-500' : 'bg-slate-400'}`;
+      kn.className = `w-3 h-3 rounded-full bg-white transition-transform ${simStudioHints ? 'translate-x-4' : 'translate-x-1'}`;
+      renderSimStudioStage();
+    }
+
+    function setSimStudioMode(mode) {
+      simStudioMode = mode;
+      document.getElementById('simModeViewBtn').className = mode === 'view' ? 'px-3.5 py-1.5 rounded-lg bg-emerald-600 text-white transition' : 'px-3.5 py-1.5 rounded-lg opacity-75 hover:opacity-100 transition';
+      document.getElementById('simModeTrainBtn').className = mode === 'train' ? 'px-3.5 py-1.5 rounded-lg bg-emerald-600 text-white transition' : 'px-3.5 py-1.5 rounded-lg opacity-75 hover:opacity-100 transition';
+      renderSimStudioStage();
+    }
+
+    function checkSimTrainAnswer(idx, ansIdx, btn) {
+      const isCorrect = idx === ansIdx;
+      btn.classList.remove('border-slate-300');
+      btn.classList.add(isCorrect ? 'bg-emerald-500' : 'bg-rose-500', 'text-white', 'border-transparent');
+    }
+
+    function renderSimStudioStage() {
+      const item = simStudioItems.find(x => x.id === activeSimStudioId) || simStudioItems[0];
+      const stage = document.getElementById('simStudioStage');
+      const isDark = item.theme === 'dark';
+
+      stage.className = `rounded-[2rem] border shadow-xl overflow-hidden transition-colors duration-500 ${
+        isDark ? 'bg-[#1D201F] text-white border-slate-700' : 'bg-white text-inkDark border-sageSoft'
+      }`;
+
+      document.getElementById('simStudioIcon').textContent = item.icon;
+      document.getElementById('simStudioTitle').textContent = item.title;
+      document.getElementById('simStudioSubtitle').textContent = item.subtitle;
+
+      document.getElementById('simStudioStepsBar').innerHTML = item.steps.map(st => {
+        const active = st.n === simStudioStep;
+        return `
+          <button onclick="setSimStudioStep(${st.n})" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-extrabold transition shrink-0 ${
+            active
+              ? 'bg-emerald-600 text-white shadow-sm'
+              : isDark ? 'bg-white/10 text-slate-300 hover:bg-white/20' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+          }">
+            <span class="w-4 h-4 rounded-full text-[10px] flex items-center justify-center ${active ? 'bg-white text-emerald-700' : 'bg-slate-400/30'}">${st.n}</span>
+            <span>${st.label}</span>
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('simStudioViewport').innerHTML = item.renderSvg(simStudioStep, simStudioHints, simStudioSpeed);
+
+      const trainPanel = document.getElementById('simStudioTrainPanel');
+      if (simStudioMode === 'train' && item.quiz) {
+        trainPanel.classList.remove('hidden');
+        trainPanel.innerHTML = `
+          <div class="space-y-3">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-500">🎯 Тренинг сұрағы (ҰБТ тексерісі):</div>
+            <p class="text-sm font-bold">${item.quiz.q}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              ${item.quiz.opts.map((opt, idx) => `
+                <button onclick="checkSimTrainAnswer(${idx}, ${item.quiz.ans}, this)" class="px-4 py-2.5 rounded-xl border border-slate-300/40 text-xs font-bold text-left hover:opacity-90 transition">
+                  ${opt}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      } else {
+        trainPanel.classList.add('hidden');
+      }
+    }
+
+    function renderSimStudioCards() {
+      const list = simStudioItems.filter(x => simStudioCat === 'all' || x.cat === simStudioCat);
+      document.getElementById('simStudioCardsGrid').innerHTML = list.map(item => {
+        const isSel = item.id === activeSimStudioId;
+        return `
+          <div onclick="selectSimStudio('${item.id}', true)" class="organic-card shimmer-hover rounded-3xl overflow-hidden cursor-pointer flex flex-col justify-between border transition-all ${isSel ? 'ring-2 ring-emerald-500 border-emerald-400' : 'border-sageSoft'}">
+            <div>
+              <div class="h-36 bg-gradient-to-br ${item.theme === 'dark' ? 'from-slate-800 to-slate-900' : 'from-emerald-50 to-sky-50'} relative flex items-center justify-center p-3 border-b border-slate-200/60">
+                <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-white/95 border border-slate-200 text-[11px] font-bold text-slate-700">${item.badge}</span>
+                <span class="text-5xl">${item.icon}</span>
+              </div>
+              <div class="p-5 space-y-2">
+                <h4 class="text-base font-extrabold text-inkDark leading-snug">${item.title}</h4>
+                <p class="text-xs text-inkMuted leading-relaxed">${item.cardDesc}</p>
+              </div>
+            </div>
+            <div class="px-5 pb-4 text-xs font-extrabold ${isSel ? 'text-emerald-600' : 'text-sageDark'}">
+              ${isSel ? '● Белсенді симуляция' : 'Симуляцияны ашу →'}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    renderSimStudioStage();
+    renderSimStudioCards();
 
     renderPlaylist();
   </script>
